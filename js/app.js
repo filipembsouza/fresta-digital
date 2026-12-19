@@ -263,7 +263,7 @@ function escolhidas(sug) {
 function faltaLevantar() {
   const faltas = C.dimensoes.flatMap((d) => d.itens.filter((it) => S.r[it.id]?.v === "NS").map((it) => ({ d, it })));
   if (!faltas.length) return "";
-  return `<div class="ex stack" style="gap:10px"><h3>${esc(UI.faltaTitulo)}</h3><p style="margin:0">${esc(UI.faltaIntro)}</p>
+  return `<div class="ex stack" style="gap:10px"><h2 style="font-size:22px">${esc(UI.faltaTitulo)}</h2><p style="margin:0">${esc(UI.faltaIntro)}</p>
   <ul style="list-style:none;padding:0;margin:0;display:grid;gap:10px">${faltas.map(({ d, it }) => `<li><strong>${esc(it.id)}</strong> ${esc(it.texto)}<br><span class="small muted">${esc(UI.nivelDecisao)}: ${esc(it.nivelDecisao)}</span></li>`).join("")}</ul></div>`;
 }
 function telaResultado() {
