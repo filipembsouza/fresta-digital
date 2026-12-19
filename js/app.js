@@ -507,7 +507,7 @@ document.addEventListener("input", (e) => {
 });
 
 async function acao(a, el) {
-  else if (a === "ir") { const c = $(el.dataset.alvo); c?.scrollIntoView({ block: "start" }); c?.focus({ preventScroll: true }); }
+  if (a === "ir") { const c = $(el.dataset.alvo); c?.scrollIntoView({ block: "start" }); c?.focus({ preventScroll: true }); }
   else if (a === "levar") {
     const sug = sugerirPrioridades(C.dimensoes, resp());
     for (const id of escolhidas(sug)) if (!S.plano.some((p) => p.item === id)) {
