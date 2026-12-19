@@ -12,7 +12,7 @@ export const UI = {
   temaNota: "O site começa no tema que o seu sistema usa. O botão no cabeçalho alterna entre claro e escuro, e a escolha fica guardada neste navegador.",
   temaSistemaBtn: "Voltar ao tema do sistema",
   privacidade: "As respostas ficam só nesta aba e somem ao fechar a página. Nenhuma resposta é enviada nem armazenada, aqui ou no seu computador. Antes de sair, baixe o relatório em PDF: é ele que guarda a aplicação.",
-  nsOrientacao: (instancia) => `Não sei informar: esta condição é decidida por ${instancia}. Busque a informação com essa instância e anote o documento no campo abaixo. O item não pontua, e o nível da dimensão fica provisório até a resposta chegar.`,
+  nsOrientacao: (instancia) => `Não sei informar. Quem decide esta condição: ${instancia}. Busque a informação com quem decide e anote o documento no campo abaixo. O item não pontua, e o nível da dimensão fica provisório até a resposta chegar.`,
   faltaTitulo: "O que falta levantar",
   faltaIntro: "Estes itens ficaram como “não sei informar”. Enquanto não forem respondidos, o nível das dimensões envolvidas é provisório. Leve esta lista a quem decide cada condição.",
   comecar: "Começar diagnóstico",
