@@ -17,7 +17,7 @@ export const UI = {
   abrirSalva: "Abrir aplicação salva",
   emBranco: "Baixar checklist em branco (PDF)",
   nomeTitulo: "Por que Fresta Digital",
-  nome: "Fresta é a abertura estreita por onde a luz atravessa uma parede fechada. É a imagem que esta pesquisa encontrou para o uso pedagógico das tecnologias digitais na prisão: ele não entra por uma porta aberta, mas por aberturas estreitas, condicionadas pela segurança, pela norma e pela infraestrutura — e que existem mesmo onde parecem não existir. O checklist serve para enxergar essas frestas: onde já há passagem, onde ainda está fechado e de quem depende alargar cada abertura.",
+  nome: "Fresta é a abertura estreita por onde a luz atravessa uma parede fechada. O nome retoma a imagem das prisões como bolhas analógicas, de Toreld e Foss (2024): numa sociedade em rede, a unidade prisional permanece fora da rede, e a restrição às tecnologias digitais acaba somada à pena. O uso pedagógico dessas tecnologias não entra por uma porta aberta, mas por aberturas estreitas, condicionadas pela segurança, pela norma e pela infraestrutura — e que existem mesmo onde parecem não existir. Se o projeto do CPP abriu, no Distrito Federal, uma fresta nessa bolha, dentro dos limites fixados pelos documentos, este checklist serve para qualificar as condições dessa abertura: onde já há passagem, onde ainda está fechado e de quem depende alargar cada fresta.",
   passosTitulo: "Do diagnóstico ao plano, em quatro passos",
   passos: [
     ["Passo 1", "Identifique a unidade", "Unidade, escola, data e quem responde."],
