@@ -298,17 +298,18 @@ function telaResultado() {
   <div class="cards">${R.map(({ d, c }) => cartao(d, c)).join("")}</div>
   ${m ? `<div class="ex stack" style="gap:10px"><h3>${esc(UI.guardarTitulo)}</h3><p style="margin:0">${esc(UI.guardarTexto)}</p><div class="row"><button class="btn main" type="button" data-act="pdf">${esc(UI.baixarPdf)}</button></div></div>` : ""}
 </div></section>
-<section class="dark band" id="porOndeComecar" tabindex="-1"><div class="wrap stack" style="gap:16px">
-  <h2 style="color:#FFFFFF">${esc(UI.prioTitulo)}</h2>
-  <p class="measure muted">${esc(pI)}</p>
+<section class="dark band" id="porOndeComecar" tabindex="-1"><div class="wrap"><div class="etapa stack" style="gap:18px">
+  <div class="stack" style="gap:6px"><span class="eyebrow">${esc(UI.prioEyebrow)}</span><h2 style="color:#FFFFFF">${esc(UI.prioTitulo)}</h2></div>
+  <p style="margin:0;color:#DCE7FF">${esc(UI.prioIntro)}</p>
+  <ol class="regras">${UI.prioRegras.map((r) => `<li><span><strong>${esc(r[0])}</strong> ${esc(r[1])}</span></li>`).join("")}</ol>
   ${sug.length ? `<fieldset class="opts" id="prio"><legend style="color:#DCE7FF" id="prioLeg">${esc(UI.prioLegenda(esc3.length))}</legend><div class="prio">${sug.map((s) => {
     const x = itemPorId(s.id);
     const mot = s.motivo === "zero" ? `${UI.prioMotivo.zero} na ${x.d.id}` : UI.prioMotivo[s.motivo];
     const on = esc3.includes(s.id);
     return `<label><input type="checkbox" value="${s.id}" data-prio${on ? " checked" : ""}${!on && esc3.length >= 3 ? " disabled" : ""}><span><b>${esc(s.id)}</b><span class="small">${esc(mot)}</span></span></label>`;
-  }).join("")}</div></fieldset>` : `<p class="muted">${esc(m ? UI.prioVazio : UI.prioSemRespostas)}</p>`}
+  }).join("")}</div></fieldset>` : `<p class="vazioPrio">${esc(m ? UI.prioVazio : UI.prioSemRespostas)}</p>`}
   <div class="row navfim"><a class="btn ghost" href="${volta[0]}">${m ? SETA_VOLTAR : ""}${esc(volta[1])}</a>${m ? `<button class="btn light" type="button" data-act="levar">${esc(UI.levarPlano)}${SETA_AVANCAR}</button>` : ""}</div>
-</div></section>`;
+</div></div></section>`;
 }
 function cartao(d, c) {
   let corpo = "";
