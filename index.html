@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fresta Digital</title>
+<meta name="claude:search" content="Fresta Digital é um checklist diagnóstico, em português, das condições institucionais para o uso pedagógico das tecnologias digitais na educação prisional. Escola e direção da unidade marcam o estágio de 28 itens em sete dimensões e recebem um perfil por dimensão, leituras, orientações, plano de ação e relatório em PDF. Visual em azul profundo com a imagem de uma fresta de luz numa parede; nenhuma resposta é armazenada.">
+<meta name="description" content="Checklist diagnóstico das condições institucionais para o uso pedagógico das tecnologias digitais na educação prisional. Gratuito, de acesso aberto e sem armazenamento de respostas.">
+<meta name="theme-color" content="#071A3D">
+<link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="content/checklist-v1.0.json" as="fetch" type="application/json" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect x='1' y='1' width='26' height='26' rx='5' fill='%23071A3D'/%3E%3Crect x='12' y='4' width='4' height='20' rx='1' fill='%236FE3FF'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#conteudo" id="skip">Pular para o conteúdo</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio">
+      <svg width="30" height="30" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="5" fill="#071A3D"/><rect x="12" y="4" width="4" height="20" rx="1" fill="#6FE3FF"/></svg>
+      <span>Fresta Digital</span>
+    </a>
+    <span class="prog" id="prog" hidden><span id="progTxt"></span><span class="bar" aria-hidden="true"><i id="progBar"></i></span></span>
+    <button class="menubtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span id="menuTxt">Menu</span></button>
+    <nav class="nav" id="nav" aria-label="Principal"></nav>
+  </div>
+</header>
+<main id="conteudo" tabindex="-1">
+  <div class="wrap band"><p>Carregando o checklist…</p></div>
+</main>
+<footer class="foot" id="foot"></footer>
+<div id="print" aria-hidden="true"></div>
+<dialog id="dlg" aria-labelledby="dlgT" aria-describedby="dlgD">
+  <h2 id="dlgT" style="font-size:22px"></h2>
+  <p id="dlgD" style="margin-top:10px"></p>
+  <div class="row" style="margin-top:16px"><button class="btn main" id="dlgSim" type="button"></button><button class="btn" id="dlgNao" type="button"></button></div>
+</dialog>
+<input type="file" id="arquivo" accept=".json,application/json" hidden>
+<div class="toast" id="toast" hidden><span id="toastTxt" role="status" aria-live="polite"></span><span id="toastAcoes"></span></div>
+<noscript><div class="wrap band"><p>O Fresta Digital precisa de JavaScript para calcular o perfil. Sem ele, use o checklist impresso do Apêndice F.</p></div></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

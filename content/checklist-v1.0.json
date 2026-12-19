@@ -1,0 +1,1408 @@
+{
+ "instrumento": "Fresta Digital",
+ "versao": "1.0",
+ "titulo": "CHECKLIST DIAGNÓSTICO DAS CONDIÇÕES INSTITUCIONAIS PARA O USO PEDAGÓGICO DAS TECNOLOGIAS DIGITAIS NA EDUCAÇÃO PRISIONAL",
+ "fonte": "Seção 5.8 e Apêndices F e G – Produto técnico (versão final), PPGE-MP/UnB, 2026",
+ "textos": {
+  "paraQueServe": "Para que serve? Este checklist ajuda gestores a examinar se as condições para o uso pedagógico das tecnologias digitais estão presentes na oferta educacional de uma unidade prisional, e por onde começar quando não estão. Ele não avalia pessoas, não classifica unidades e não mede aprendizagem.",
+  "quemResponde": "Quem responde? A escola que atua na unidade e a direção da unidade prisional, juntas. Cada item indica o nível de decisão, isto é, quem decide aquela condição: a escola, a direção da unidade prisional (Unidade), a gestão educacional (secretaria ou órgão responsável pela educação), a gestão penitenciária (órgão responsável pela administração penitenciária) ou todas as instâncias juntas. Nos itens que dependem da gestão educacional ou penitenciária, responda se a condição chega à sua unidade; o nível de decisão mostra com quem articular.",
+  "comoResponder": "Como responder? Para cada item, marque o estágio que descreve a situação atual:",
+  "regrasIntro": "Regras para marcar. Ao responder, observe que:",
+  "regras": [
+   "a) o estágio 3 só deve ser marcado se houver responsável, registro e revisão; se faltar qualquer um deles, marque 2;",
+   "b) quando o item tiver mais de uma parte, marque o estágio da parte menos avançada;",
+   "c) nos itens que dependem da gestão educacional ou penitenciária, NS é uma resposta esperada: anote a dúvida e leve a pergunta ao órgão responsável;",
+   "d) sempre que possível, indique na última coluna o documento que comprova o estágio marcado."
+  ],
+  "comoLer": "Como ler o resultado. Em cada dimensão, a soma indica o nível: Nível 1 – Condições iniciais (0 a 4 pontos), Nível 2 – Condições em construção (5 a 8) e Nível 3 – Condições articuladas (9 a 12). Os itens marcados com NS não entram na soma: some apenas os itens respondidos, use as faixas correspondentes e considere o nível provisório até obter a informação. Com três itens respondidos, as faixas são 0 a 3 (Nível 1), 4 a 6 (Nível 2) e 7 a 9 (Nível 3); com dois, 0 a 2, 3 a 4 e 5 a 6; com um, 0 ou 1, 2 e 3; sem nenhum item respondido, a dimensão fica sem nível, por informação insuficiente. Qualquer que seja o nível, todo item marcado com 0 ou NS merece atenção própria: uma soma alta não compensa um item ausente. Não some as dimensões: o resultado é o perfil das sete.",
+  "quadroF2Intro": "O Quadro F2 traz a leitura e as orientações de cada nível. A leitura descreve a situação mais comum naquele nível; confira-a sempre com os itens que você marcou com 0 ou NS.",
+  "porOndeComecar": "Por onde começar? Escolha no máximo três prioridades, nesta ordem: (1) itens marcados com NS, buscando a informação e o registro; (2) itens com 0 nas dimensões D3 e D4, que sustentam as demais; (3) antes de qualquer expansão da oferta, o item 7.4.",
+  "comoUsarPlano": "Como usar o plano de ação? Para cada prioridade escolhida, preencha uma linha do Quadro F3. Em “O que fazer”, use a orientação do Quadro F2 correspondente à dimensão e ao nível da unidade; para itens marcados com NS, a ação é buscar a informação. Em “Com quem articular”, use o nível de decisão indicado no item. O prazo é definido pela equipe, considerando o calendário letivo e a data da próxima aplicação do checklist. Em “Registro que vai mostrar a mudança”, indique o documento que comprovará o avanço: é ele que será conferido na próxima aplicação. A primeira linha do quadro traz um exemplo.",
+  "reflexaoFinal": "Reflexão final (sem pontuação). Converse com a equipe a partir destas perguntas:",
+  "reflexaoPerguntas": [
+   "a) as tecnologias digitais na unidade foram pensadas a partir da realidade dos estudantes, ou apenas levadas para a prisão?",
+   "b) elas desenvolvem o letramento digital, com leitura, escrita, produção e participação, ou se limitam ao uso do equipamento?",
+   "c) o que se registra mostra o que os estudantes aprendem, ou apenas presenças e acessos?"
+  ],
+  "nota": "Nota. Este diagnóstico mostra condições declaradas por quem responde. Os riscos e pontos de atenção indicados vêm da pesquisa que deu origem ao instrumento e não são previsões sobre a sua unidade, nem medem efeitos sobre a ressocialização ou a reincidência.",
+  "fonteF1": "Fonte: elaborado pelo autor (2026).",
+  "fonteF2": "Fonte: elaborado pelo autor (2026), com base nos resultados e na discussão da dissertação.",
+  "fonteF3": "Fonte: elaborado pelo autor (2026). A primeira linha é um exemplo ilustrativo.",
+  "apendiceGIntro": "Este apêndice reúne a fundamentação do produto em dois quadros. O Quadro G1 fundamenta a devolutiva: para cada dimensão, indica a categoria e o resultado de origem e, para cada nível, apresenta a leitura segundo o referencial teórico e os resultados da pesquisa e as orientações do Quadro F2, com a seção ou o autor que as sustentam. O Quadro G2 mostra a derivação de cada um dos 28 itens.",
+  "fonteG1": "Fonte: elaborado pelo autor (2026), com base nos Capítulos 2, 4, 5 e 6.",
+  "quadroG2Intro": "O Quadro G2 mostra a origem de cada item: o que a pesquisa encontrou, os documentos em que isso aparece e a seção da dissertação em que é analisado. Os códigos DOC remetem ao Apêndice A, e os códigos PS, ao Quadro 3 (corpus complementar).",
+  "fonteG2": "Fonte: elaborado pelo autor (2026), com base nos Capítulos 4 e 5, no Apêndice A e no Quadro 3.",
+  "identificacaoModelo": [
+   "Unidade prisional: ______________________________________________",
+   "Escola: ________________________________________________________",
+   "Data: ____/____/________",
+   "Responsáveis pelo preenchimento: _________________________________",
+   "Quem responde: (   ) escola     (   ) direção da unidade     (   ) as duas",
+   "Há hoje atividade educacional com tecnologias digitais conectadas na unidade? (   ) sim     (   ) não     (   ) em planejamento"
+  ]
+ },
+ "escala": [
+  {
+   "valor": "0",
+   "rotulo": "sem registro",
+   "descricao": "não há previsão nem procedimento",
+   "linha": "0 – sem registro: não há previsão nem procedimento;"
+  },
+  {
+   "valor": "1",
+   "rotulo": "previsto",
+   "descricao": "consta em norma, plano ou projeto, mas ainda não foi posto em prática",
+   "linha": "1 – previsto: consta em norma, plano ou projeto, mas ainda não foi posto em prática;"
+  },
+  {
+   "valor": "2",
+   "rotulo": "em implementação",
+   "descricao": "está em execução parcial, ou ainda falta responsável, registro ou revisão",
+   "linha": "2 – em implementação: está em execução parcial, ou ainda falta responsável, registro ou revisão;"
+  },
+  {
+   "valor": "3",
+   "rotulo": "institucionalizado",
+   "descricao": "está em execução regular, com responsável, registro e revisão",
+   "linha": "3 – institucionalizado: está em execução regular, com responsável, registro e revisão;"
+  },
+  {
+   "valor": "NS",
+   "rotulo": "não sei informar",
+   "descricao": "não recebe pontuação e é contado à parte",
+   "linha": "NS – não sei informar: não recebe pontuação e é contado à parte."
+  }
+ ],
+ "niveis": [
+  {
+   "nivel": 1,
+   "nome": "Condições iniciais",
+   "faixa": "0 a 4 pontos"
+  },
+  {
+   "nivel": 2,
+   "nome": "Condições em construção",
+   "faixa": "5 a 8 pontos"
+  },
+  {
+   "nivel": 3,
+   "nome": "Condições articuladas",
+   "faixa": "9 a 12 pontos"
+  }
+ ],
+ "dimensoes": [
+  {
+   "id": "D1",
+   "nome": "Finalidade educativa e direito",
+   "itens": [
+    {
+     "id": "1.1",
+     "texto": "Há documento institucional que define as finalidades educativas do uso das tecnologias digitais (por exemplo: letramento digital, continuidade escolar, preparação para a vida após a saída).",
+     "nivelDecisao": "Todas as instâncias",
+     "g2": {
+      "encontrou": "A tecnologia entrou nos documentos com funções institucionais diferentes; a finalidade educativa é declarada, mas a decisão sobre ela fica em aberto.",
+      "documentos": [
+       "PS-009",
+       "DOC-079",
+       "DOC-081",
+       "DOC-093"
+      ],
+      "secoes": [
+       "4.3.1",
+       "5.5"
+      ]
+     }
+    },
+    {
+     "id": "1.2",
+     "texto": "Os responsáveis pela oferta educacional com tecnologias estão designados em documento.",
+     "nivelDecisao": "Todas as instâncias",
+     "g2": {
+      "encontrou": "O direito só chega à prática quando responsabilidades, recursos e procedimentos ganham forma institucional; as competências estão divididas entre instâncias.",
+      "documentos": [
+       "DOC-042"
+      ],
+      "secoes": [
+       "4.3.1",
+       "5.6"
+      ]
+     }
+    },
+    {
+     "id": "1.3",
+     "texto": "Há regra para repor ou remarcar as atividades educacionais suspensas por falta de espaço, equipamento ou efetivo.",
+     "nivelDecisao": "Escola e unidade",
+     "g2": {
+      "encontrou": "A informática foi reduzida por falta de espaço, de profissionais e, principalmente, de agentes de segurança; um direito condicionado à vaga e à permanência funciona como moeda de troca.",
+      "documentos": [
+       "DOC-050",
+       "DOC-086"
+      ],
+      "secoes": [
+       "4.1.1",
+       "5.1"
+      ]
+     }
+    },
+    {
+     "id": "1.4",
+     "texto": "Os usos das tecnologias são planejados a partir de levantamento dos saberes, interesses e necessidades dos estudantes.",
+     "nivelDecisao": "Escola",
+     "g2": {
+      "encontrou": "A plataforma é de uso geral, levada à prisão; adequar a tecnologia exige partir do mundo dos estudantes.",
+      "documentos": [
+       "DOC-093"
+      ],
+      "secoes": [
+       "5.5"
+      ]
+     }
+    }
+   ],
+   "linhaSoma": "Soma da D1: ______   Itens respondidos: ______   Itens com NS: ______   Nível: ______   (   ) provisório",
+   "leituras": [
+    {
+     "nivel": 1,
+     "leitura": [
+      [
+       "O que indica",
+       "A educação com tecnologias ainda não tem finalidade definida nem responsáveis nomeados. A oferta depende do espaço, do equipamento e do efetivo disponíveis no dia."
+      ],
+      [
+       "Risco",
+       "A educação passa a funcionar como benefício que pode ser suspenso, e não como direito."
+      ]
+     ],
+     "orientacoes": [
+      "Formalizar, em documento conjunto da educação e da administração penitenciária, as finalidades educativas do uso das tecnologias e os responsáveis pela oferta.",
+      "Definir regra para repor as atividades suspensas, para que a educação não ceda de forma recorrente às rotinas da unidade."
+     ]
+    },
+    {
+     "nivel": 2,
+     "leitura": [
+      [
+       "O que já ajuda",
+       "Já há finalidades ou responsáveis definidos, o que dá à oferta uma base institucional."
+      ],
+      [
+       "O que ainda falta",
+       "As finalidades podem existir no papel sem orientar o uso, e a tecnologia pode se reduzir à transmissão de conteúdo."
+      ]
+     ],
+     "orientacoes": [
+      "Completar o que falta entre finalidades, responsáveis e regra de reposição.",
+      "Planejar os usos a partir da realidade e dos saberes dos estudantes."
+     ]
+    },
+    {
+     "nivel": 3,
+     "leitura": [
+      [
+       "O que foi conquistado",
+       "A oferta é tratada como direito, tem responsáveis e usos planejados a partir dos estudantes."
+      ],
+      [
+       "Ponto de atenção",
+       "Boas condições dentro da unidade não bastam sozinhas: o retorno ao convívio social depende também do que acontece depois da saída (veja a D5)."
+      ]
+     ],
+     "orientacoes": [
+      "Revisar periodicamente as finalidades declaradas, ouvindo os estudantes.",
+      "Ligar a oferta à continuidade dos estudos após a saída (veja a D5)."
+     ]
+    }
+   ],
+   "g1": {
+    "niveis": [
+     {
+      "nivel": 1,
+      "leitura": [
+       [
+        "Riscos indicados pelo referencial",
+        "Sem finalidades nem responsáveis definidos, a educação tende a funcionar como benefício condicionado: o “prêmio disciplinar” descrito por Lopes e Fonseca (2025) e a “moeda de troca” entre tempo de estudo e tempo de prisão apontada por Borborema e Peretta (2023). Permanece aberta a distância entre direito formal e efetivação mostrada no percurso documental (4.3.1)."
+       ],
+       [
+        "Implicações para o direito à ressocialização",
+        "Compromete-se a primeira condição de exercício do direito à educação: a finalidade de integração social da execução penal (LEP, art. 1º) permanece apenas declarada."
+       ]
+      ],
+      "orientacoes": [
+       "Formalizar, em documento conjunto da educação e da administração penitenciária, as finalidades educativas do uso das tecnologias e os responsáveis pela oferta (5.6).",
+       "Definir regra para repor as atividades suspensas, para que a educação não ceda de forma recorrente às rotinas da unidade (2.4; 5.6)."
+      ]
+     },
+     {
+      "nivel": 2,
+      "leitura": [
+       [
+        "O que favorece",
+        "A definição, ainda que parcial, de finalidades ou responsáveis dá à oferta forma institucional, condição para que o direito chegue à prática (4.3.1)."
+       ],
+       [
+        "O que ainda arrisca",
+        "A finalidade pode ser declarada sem orientar o uso: uma plataforma que apenas transmite conteúdos a um sujeito passivo reproduz, na tela, a educação bancária criticada por Freire (2018)."
+       ]
+      ],
+      "orientacoes": [
+       "Completar o que falta entre finalidades, responsáveis e regra de reposição (5.6).",
+       "Planejar os usos a partir da realidade e dos saberes dos estudantes (Freire, 2021; Santos, 2007)."
+      ]
+     },
+     {
+      "nivel": 3,
+      "leitura": [
+       [
+        "O que foi conquistado",
+        "A educação é tratada como direito que exige ação estatal, como a pesquisa define a ressocialização (2.2), e a tecnologia é adequada aos sujeitos, e não apenas inserida (Dagnino; Brandão; Novaes, 2010)."
+       ],
+       [
+        "Ponto de atenção",
+        "Baratta (2011) adverte que não se pode, ao mesmo tempo, excluir e incluir, e que a reeducação deveria começar pela sociedade excludente (2.2): a efetivação do direito depende também do que ocorre fora da instituição."
+       ]
+      ],
+      "orientacoes": [
+       "Revisar periodicamente as finalidades declaradas, ouvindo os estudantes (2.2; 4.3.5).",
+       "Ligar a oferta à continuidade dos estudos após a saída (ver D5)."
+      ]
+     }
+    ],
+    "categoria": "1. Direito à educação e ressocialização em uma sociedade digital.",
+    "resultado": "Direito reconhecido (LEP, CF, LDB) antes das condições para realizá-lo; o direito só chega à prática quando responsabilidades, recursos e procedimentos ganham forma institucional (4.3.1)."
+   }
+  },
+  {
+   "id": "D2",
+   "nome": "Mediação pedagógica e formação",
+   "itens": [
+    {
+     "id": "2.1",
+     "texto": "A proposta define as funções de mediação (docente, tutor) e o tempo previsto para acompanhar cada estudante.",
+     "nivelDecisao": "Escola",
+     "g2": {
+      "encontrou": "Os documentos garantem a presença de mediadores, mas dizem pouco sobre a mediação como relação, que depende de tempo, professores e vínculo.",
+      "documentos": [
+       "DOC-093"
+      ],
+      "secoes": [
+       "4.3.4",
+       "5.4"
+      ]
+     }
+    },
+    {
+     "id": "2.2",
+     "texto": "A proposta define o que entende por letramento digital e prevê atividades de pesquisa, produção e autoria dos estudantes.",
+     "nivelDecisao": "Escola",
+     "g2": {
+      "encontrou": "Usar a plataforma não equivale a letramento; a finalidade declarada é mais ampla que as práticas autorizadas.",
+      "documentos": [
+       "DOC-093"
+      ],
+      "secoes": [
+       "4.3.2",
+       "5.4"
+      ]
+     }
+    },
+    {
+     "id": "2.3",
+     "texto": "Os professores recebem formação para a mediação pedagógica com tecnologias.",
+     "nivelDecisao": "Gestão educacional",
+     "g2": {
+      "encontrou": "Em 2025, a única ação formativa para os profissionais da educação tratou de rotinas de segurança.",
+      "documentos": [
+       "DOC-057"
+      ],
+      "secoes": [
+       "4.3.3",
+       "5.6"
+      ]
+     }
+    },
+    {
+     "id": "2.4",
+     "texto": "Os policiais penais recebem formação sobre a finalidade educativa da execução penal e sobre seu papel nas atividades educacionais.",
+     "nivelDecisao": "Gestão penitenciária",
+     "g2": {
+      "encontrou": "A lei da carreira trocou “acompanhar, instruir e orientar” por “conduzir, mantendo sob vigilância”",
+      "documentos": [
+       "DOC-095",
+       "DOC-096"
+      ],
+      "secoes": [
+       "4.3.3",
+       "5.6"
+      ]
+     }
+    }
+   ],
+   "linhaSoma": "Soma da D2: ______   Itens respondidos: ______   Itens com NS: ______   Nível: ______   (   ) provisório",
+   "leituras": [
+    {
+     "nivel": 1,
+     "leitura": [
+      [
+       "O que indica",
+       "Há quem acompanhe os estudantes, mas não está definido como se faz a mediação, nem há formação para ela."
+      ],
+      [
+       "Risco",
+       "A tecnologia tende a se resumir ao uso da plataforma, o que não é o mesmo que aprender a usar o digital de forma crítica."
+      ]
+     ],
+     "orientacoes": [
+      "Definir as funções de mediação e o tempo de acompanhamento de cada estudante.",
+      "Formar os professores para transformar a ferramenta em situação de aprendizagem.",
+      "Incluir na formação dos policiais penais a finalidade educativa da pena."
+     ]
+    },
+    {
+     "nivel": 2,
+     "leitura": [
+      [
+       "O que já ajuda",
+       "A mediação está prevista, e o professor continua no centro da relação educativa."
+      ],
+      [
+       "O que ainda falta",
+       "A formação ainda é de um lado só, educação ou segurança, e o ensino a distância pode afastar professor e estudante."
+      ]
+     ],
+     "orientacoes": [
+      "Estender a formação ao lado que ainda não a recebe e combiná-la com mudanças de rotina, efetivo e planejamento.",
+      "Definir o letramento digital como prática de leitura, escrita, produção e participação, e não só de operação do equipamento."
+     ]
+    },
+    {
+     "nivel": 3,
+     "leitura": [
+      [
+       "O que foi conquistado",
+       "Mediação definida, letramento digital entendido além do uso da ferramenta, e professores e policiais penais formados para a finalidade educativa."
+      ],
+      [
+       "Ponto de atenção",
+       "Presença de mediador e registro de atividade mostram que a oferta está em execução, mas não mostram o que se aprende (veja a D7)."
+      ]
+     ],
+     "orientacoes": [
+      "Avaliar o que a mediação produz na aprendizagem e no letramento digital (veja a D7).",
+      "Manter formação continuada conjunta de educadores e policiais penais."
+     ]
+    }
+   ],
+   "g1": {
+    "niveis": [
+     {
+      "nivel": 1,
+      "leitura": [
+       [
+        "Riscos indicados pelo referencial",
+        "Sem mediação definida nem formação, o recurso técnico tende a ocupar o centro do processo, aproximando-se do tecnicismo criticado por Saviani (1999) e da educação bancária criticada por Freire (2018); para Lévy (1999), não basta estar diante de uma tela. A formação limitada à segurança acompanha o deslocamento, na lei da carreira, de acompanhar, instruir e orientar para conduzir e vigiar (4.3.3)."
+       ],
+       [
+        "Implicações para o direito à ressocialização",
+        "O uso operacional da plataforma pode ser tomado por letramento digital, o que restringe a participação em práticas sociais mediadas por tecnologias digitais (4.3.4; Cap. 6)."
+       ]
+      ],
+      "orientacoes": [
+       "Definir as funções de mediação e o tempo de acompanhamento de cada estudante (4.3.4).",
+       "Formar os professores para transformar a ferramenta em situação de aprendizagem (Bagetti; Mallmann, 2018).",
+       "Incluir na formação dos policiais penais a finalidade educativa da pena (5.6)."
+      ]
+     },
+     {
+      "nivel": 2,
+      "leitura": [
+       [
+        "O que favorece",
+        "A mediação prevista mantém o educador no centro: para Feenberg (2013c), a interação com o professor continua a ser o pilar da educação, qualquer que seja o meio (2.3). A combinação entre atividades a distância e encontros presenciais preserva esse lugar (4.3.4)."
+       ],
+       [
+        "O que ainda arrisca",
+        "Cruz e Bernardi (2024) registraram que a modalidade a distância acabou por distanciar educadores e educandas (2.5); e, para Saraiva (2022), a formação de um só lado tende a ser absorvida pelo cotidiano prisional (5.6)."
+       ]
+      ],
+      "orientacoes": [
+       "Estender a formação ao lado que ainda não a recebe e combiná-la com mudanças de rotina, efetivo e planejamento (5.6).",
+       "Definir o letramento digital como prática de leitura, escrita, produção e participação, e não só de operação do equipamento (Soares, 2002; Street, 1984; Kleiman, 1995)."
+      ]
+     },
+     {
+      "nivel": 3,
+      "leitura": [
+       [
+        "O que foi conquistado",
+        "Há condições para que o estudante participe da construção do próprio conhecimento, com pensamento crítico, autonomia e letramento digital (2.3); a alfabetização mediada por tecnologias e acompanhada pelo docente teve bons resultados na experiência de Cárdenas Tinjacá (2019)."
+       ],
+       [
+        "Ponto de atenção",
+        "A presença de mediadores e o registro das atividades comprovam a execução, mas não demonstram o que se aprende (4.3.4); a prisionização alcança também o pessoal da instituição (Baratta, 2011)."
+       ]
+      ],
+      "orientacoes": [
+       "Avaliar o que a mediação produz na aprendizagem e no letramento digital (ver D7).",
+       "Manter formação continuada conjunta de educadores e policiais penais (Onofre; Julião, 2013)."
+      ]
+     }
+    ],
+    "categoria": "2. Mediação pedagógica, letramento digital e autonomia.",
+    "resultado": "Os documentos descrevem quem acompanha e como a presença é registrada, mas não o que o acompanhamento produz; a formação prevista para educadores em 2025 tratou de segurança (4.3.3; 4.3.4)."
+   }
+  },
+  {
+   "id": "D3",
+   "nome": "Planejamento, infraestrutura e disponibilidade",
+   "itens": [
+    {
+     "id": "3.1",
+     "texto": "A educação consta como demanda no planejamento de tecnologia da administração penitenciária (por exemplo, o PDTIC), com metas e prazos.",
+     "nivelDecisao": "Gestão penitenciária",
+     "g2": {
+      "encontrou": "O PDTIC 2025-2028 da Seape/DF não menciona a educação nem o plano distrital de educação.",
+      "documentos": [
+       "DOC-058",
+       "DOC-059"
+      ],
+      "secoes": [
+       "4.3.2",
+       "5.6"
+      ]
+     }
+    },
+    {
+     "id": "3.2",
+     "texto": "Os equipamentos e laboratórios existentes estão disponíveis para uso pedagógico direto dos estudantes, em agenda regular.",
+     "nivelDecisao": "Escola e unidade",
+     "g2": {
+      "encontrou": "Laboratórios existentes constavam como não disponíveis para o uso da escola; laboratório existente não significou laboratório disponível",
+      "documentos": [
+       "DOC-070",
+       "DOC-071",
+       "DOC-072"
+      ],
+      "secoes": [
+       "4.1.1",
+       "4.1.3"
+      ]
+     }
+    },
+    {
+     "id": "3.3",
+     "texto": "Há rotina de manutenção e suporte técnico para os equipamentos de uso educacional.",
+     "nivelDecisao": "Unidade e gestão educacional e penitenciária",
+     "g2": {
+      "encontrou": "Ter laboratório não resolve o acesso: são necessários computadores funcionais, rede, manutenção e responsável; laboratórios foram desativados por falta de equipamento.",
+      "documentos": [
+       "DOC-050",
+       "DOC-072",
+       "DOC-093"
+      ],
+      "secoes": [
+       "4.1.1",
+       "4.1.5"
+      ]
+     }
+    },
+    {
+     "id": "3.4",
+     "texto": "O planejamento conjunto de educação e segurança considera o calendário letivo ao definir os prazos de autorização e de infraestrutura.",
+     "nivelDecisao": "Todas as instâncias",
+     "g2": {
+      "encontrou": "Os tempos jurídico, pedagógico e técnico-institucional não se sincronizam; os prazos do piloto foram deslocados de um ano para o outro.",
+      "documentos": [
+       "DOC-066",
+       "DOC-072",
+       "DOC-093"
+      ],
+      "secoes": [
+       "4.2",
+       "4.3.1"
+      ]
+     }
+    }
+   ],
+   "linhaSoma": "Soma da D3: ______   Itens respondidos: ______   Itens com NS: ______   Nível: ______   (   ) provisório",
+   "leituras": [
+    {
+     "nivel": 1,
+     "leitura": [
+      [
+       "O que indica",
+       "A educação não aparece no planejamento que decide a tecnologia, e equipamentos podem existir sem chegar aos estudantes."
+      ],
+      [
+       "Risco",
+       "Sem contato com o digital durante a pena, a pessoa tende a sair com uma barreira a mais para retomar a vida em sociedade."
+      ]
+     ],
+     "orientacoes": [
+      "Incluir a educação como demanda no planejamento de tecnologia da administração penitenciária.",
+      "Tornar disponível aos estudantes o que já existe, antes de ampliar."
+     ]
+    },
+    {
+     "nivel": 2,
+     "leitura": [
+      [
+       "O que já ajuda",
+       "Há equipamentos em uso pelos estudantes."
+      ],
+      [
+       "O que ainda falta",
+       "Sem manutenção e sem prazos alinhados ao calendário letivo, o uso depende de ocasiões."
+      ]
+     ],
+     "orientacoes": [
+      "Instituir rotina de manutenção e suporte técnico para os equipamentos educacionais.",
+      "Considerar o calendário letivo nos prazos de autorização e de infraestrutura, em planejamento conjunto."
+     ]
+    },
+    {
+     "nivel": 3,
+     "leitura": [
+      [
+       "O que foi conquistado",
+       "A educação está no planejamento de tecnologia, e os equipamentos são usados regularmente pelos estudantes."
+      ],
+      [
+       "Ponto de atenção",
+       "Ter acesso não é o mesmo que saber usar de forma crítica, e uma rede fechada mantém limites (veja a D2 e a D6)."
+      ]
+     ],
+     "orientacoes": [
+      "Verificar se a infraestrutura serve a práticas de leitura, escrita e participação, e não apenas ao acesso (veja a D2).",
+      "Manter a escola na revisão periódica do planejamento de tecnologia."
+     ]
+    }
+   ],
+   "g1": {
+    "niveis": [
+     {
+      "nivel": 1,
+      "leitura": [
+       [
+        "Riscos indicados pelo referencial",
+        "Goffman (1974) chama de desculturação a perda ou a impossibilidade de adquirir os hábitos exigidos na sociedade mais ampla; em uma sociedade em rede, a restrição às tecnologias pode ser lida como forma contemporânea de desculturação, as “bolhas analógicas” de Toreld e Foss (2024). Para Castells (2011), a ausência na rede torna-se fonte de dominação. Pereira (2018) registra planos que preveem laboratórios sem política que lhes dê sentido pedagógico (2.5)."
+       ],
+       [
+        "Implicações para o direito à ressocialização",
+        "A ausência de letramento digital tende a constituir barreira adicional no retorno ao convívio social (1.3; 2.3)."
+       ]
+      ],
+      "orientacoes": [
+       "Incluir a educação como demanda no planejamento de tecnologia da administração penitenciária (5.6).",
+       "Tornar disponível aos estudantes o que já existe, antes de ampliar (1.1; 4.2)."
+      ]
+     },
+     {
+      "nivel": 2,
+      "leitura": [
+       [
+        "O que favorece",
+        "Equipamentos em uso aproximam os estudantes das práticas da sociedade em rede, condição de acesso que Monteiro, Moreira e Leite (2016) tratam como “bem primário”."
+       ],
+       [
+        "O que ainda arrisca",
+        "Sem manutenção nem planejamento que acompanhe o calendário letivo, a dessincronia entre o tempo pedagógico e o técnico-institucional permanece, e ampliar laboratórios não garante, sozinho, o direito (4.2)."
+       ]
+      ],
+      "orientacoes": [
+       "Instituir rotina de manutenção e suporte técnico para os equipamentos educacionais (Cap. 6).",
+       "Considerar o calendário letivo nos prazos de autorização e de infraestrutura, em planejamento conjunto (4.2; 5.6)."
+      ]
+     },
+     {
+      "nivel": 3,
+      "leitura": [
+       [
+        "O que foi conquistado",
+        "A educação participa do planejamento que decide a infraestrutura, na direção das sínteses, e não dos dilemas, de Feenberg (2013a); a finalidade pedagógica integra a concepção da tecnologia (Cap. 6)."
+       ],
+       [
+        "Ponto de atenção",
+        "Inclusão digital não é letramento digital: o acesso é condição, não apropriação crítica (2.3). Uma rede fechada reorganiza as restrições sem eliminá-las, somando à barreira física uma barreira digital (2.4)."
+       ]
+      ],
+      "orientacoes": [
+       "Verificar se a infraestrutura serve a práticas de leitura, escrita e participação, e não apenas ao acesso (ver D2).",
+       "Manter a escola na revisão periódica do planejamento de tecnologia (5.6)."
+      ]
+     }
+    ],
+    "categoria": "3. Tradução material do direito: planejamento, infraestrutura e disponibilidade.",
+    "resultado": "Previsão, planejamento, existência física e disponibilidade pedagógica não coincidem; laboratório existente sem acesso dos estudantes; PDTIC 2025-2028 sem menção à educação; dessincronia entre os tempos (1.1; 4.2; 4.3.1; 5.6)."
+   }
+  },
+  {
+   "id": "D4",
+   "nome": "Prioridades e credenciais",
+   "itens": [
+    {
+     "id": "4.1",
+     "texto": "Os professores que atuam na unidade têm contas e perfis de acesso aos sistemas e redes necessários à atividade educacional.",
+     "nivelDecisao": "Gestão educacional e penitenciária",
+     "g2": {
+      "encontrou": "Em 2021, a VEP autorizou o acesso, mas não havia credenciais para os professores.",
+      "documentos": [
+       "PS-003"
+      ],
+      "secoes": [
+       "4.3.2"
+      ]
+     }
+    },
+    {
+     "id": "4.2",
+     "texto": "Quando um uso educacional é autorizado, sua viabilização técnica tem responsável e prazo definidos.",
+     "nivelDecisao": "Todas as instâncias",
+     "g2": {
+      "encontrou": "A autorização não se converteu em procedimento; para o intercâmbio de dados da segurança, a portaria de 2024 fixou responsáveis e prazos.",
+      "documentos": [
+       "PS-003",
+       "DOC-089"
+      ],
+      "secoes": [
+       "4.3.2"
+      ]
+     }
+    },
+    {
+     "id": "4.3",
+     "texto": "Os critérios de priorização das demandas de tecnologia incluem a finalidade educacional.",
+     "nivelDecisao": "Gestão penitenciária",
+     "g2": {
+      "encontrou": "O PDTIC traz critérios de priorização e metas ligadas à segurança, ao monitoramento e à gestão.",
+      "documentos": [
+       "DOC-053",
+       "DOC-058"
+      ],
+      "secoes": [
+       "4.3.2"
+      ]
+     }
+    },
+    {
+     "id": "4.4",
+     "texto": "É possível identificar, no planejamento e na execução de tecnologia, as ações e os recursos destinados à educação.",
+     "nivelDecisao": "Gestão educacional e penitenciária",
+     "g2": {
+      "encontrou": "Os planejamentos educacionais e tecnológicos diferem no detalhamento, e o corpus não permite comparar os recursos.",
+      "documentos": [
+       "DOC-051",
+       "DOC-053"
+      ],
+      "secoes": [
+       "4.1.1",
+       "4.3.2"
+      ]
+     }
+    }
+   ],
+   "linhaSoma": "Soma da D4: ______   Itens respondidos: ______   Itens com NS: ______   Nível: ______   (   ) provisório",
+   "leituras": [
+    {
+     "nivel": 1,
+     "leitura": [
+      [
+       "O que indica",
+       "Usos educacionais podem ser autorizados sem nunca virar acesso, porque falta conta, fluxo ou prioridade."
+      ],
+      [
+       "Risco",
+       "A tecnologia da unidade se organiza para outras finalidades, e a educação fica com o que sobra."
+      ]
+     ],
+     "orientacoes": [
+      "Usar para a educação os meios de acesso controlado que a administração já domina, com credenciais, auditoria e responsáveis.",
+      "Transformar cada autorização educacional em credencial e procedimento, com prazo."
+     ]
+    },
+    {
+     "nivel": 2,
+     "leitura": [
+      [
+       "O que já ajuda",
+       "Já há contas ou fluxos para alguns usos educacionais."
+      ],
+      [
+       "O que ainda falta",
+       "A educação ainda é tratada caso a caso, sem lugar nos critérios que decidem o que vem primeiro."
+      ]
+     ],
+     "orientacoes": [
+      "Incluir a finalidade educacional entre os critérios de priorização das demandas de tecnologia.",
+      "Tornar identificáveis, no planejamento e na execução, as ações e os recursos destinados à educação."
+     ]
+    },
+    {
+     "nivel": 3,
+     "leitura": [
+      [
+       "O que foi conquistado",
+       "A educação tem contas, fluxos e lugar no planejamento, como as demais finalidades."
+      ],
+      [
+       "Ponto de atenção",
+       "As contas que dão acesso também registram o que se faz, e esses registros precisam de regras próprias (veja a D6)."
+      ]
+     ],
+     "orientacoes": [
+      "Revisar periodicamente os critérios de prioridade com a participação da educação.",
+      "Submeter os registros gerados pelas contas educacionais às regras próprias de dados escolares (veja a D6)."
+     ]
+    }
+   ],
+   "g1": {
+    "niveis": [
+     {
+      "nivel": 1,
+      "leitura": [
+       [
+        "Riscos indicados pelo referencial",
+        "Pela noção de código técnico (Feenberg, 2013b), as escolhas sociais integram o desenho da tecnologia (2.3); uma tecnologia concebida só com critérios de segurança pode reduzir bastante sua função educativa (2.5). Em 2021, a autorização educacional existia sem a credencial que a tornaria acesso (4.3.2)."
+       ],
+       [
+        "Implicações para o direito à ressocialização",
+        "O direito à educação passa a chegar ao ambiente digital apenas na forma admitida pela arquitetura de controle (4.3.2)."
+       ]
+      ],
+      "orientacoes": [
+       "Usar para a educação os meios de acesso controlado que a administração já domina, com credenciais, auditoria e responsáveis (4.3.2).",
+       "Transformar cada autorização educacional em credencial e procedimento, com prazo (4.3.2)."
+      ]
+     },
+     {
+      "nivel": 2,
+      "leitura": [
+       [
+        "O que favorece",
+        "Credenciais ou fluxos para alguns usos mostram que os meios de acesso controlado podem servir também à educação, e não só ao intercâmbio entre órgãos de segurança (4.3.2)."
+       ],
+       [
+        "O que ainda arrisca",
+        "Enquanto a educação não integra os critérios de prioridade, tende a ser tratada caso a caso; Saraiva (2022) observa que, em conflitos entre setores, prevalecem os ditames da segurança (2.4)."
+       ]
+      ],
+      "orientacoes": [
+       "Incluir a finalidade educacional entre os critérios de priorização das demandas de tecnologia (5.6).",
+       "Tornar identificáveis, no planejamento e na execução, as ações e os recursos destinados à educação (4.3.2)."
+      ]
+     },
+     {
+      "nivel": 3,
+      "leitura": [
+       [
+        "O que foi conquistado",
+        "As finalidades educativas participam das escolhas que definem a tecnologia, na direção da racionalização subversiva de Feenberg (2013a): as restrições da prisão não precisam definir sozinhas as finalidades dos recursos técnicos (2.5)."
+       ],
+       [
+        "Ponto de atenção",
+        "As mesmas credenciais que dão acesso também registram; a análise mostrou a educação aparecendo no sistema de gestão penitenciária como dado sobre a pessoa presa (4.3.2)."
+       ]
+      ],
+      "orientacoes": [
+       "Revisar periodicamente os critérios de prioridade com a participação da educação (5.6).",
+       "Submeter os registros gerados pelas contas educacionais às regras próprias de dados escolares (ver D6)."
+      ]
+     }
+    ],
+    "categoria": "4. Seletividade das finalidades e prioridades tecnológicas.",
+    "resultado": "Tecnologia regulamentada antes para comunicação, atendimento jurídico, segurança e gestão; em 2021, autorização da VEP sem credencial para os professores (4.3.1; 4.3.2)."
+   }
+  },
+  {
+   "id": "D5",
+   "nome": "Acesso e continuidade da trajetória",
+   "itens": [
+    {
+     "id": "5.1",
+     "texto": "Os critérios de seleção e matrícula para as atividades educacionais com tecnologia são públicos e conhecidos pelos estudantes.",
+     "nivelDecisao": "Escola e unidade",
+     "g2": {
+      "encontrou": "O ingresso passa por seleção nos Núcleos de Ensino; o acesso condicionado à seleção aproxima a educação de um prêmio.",
+      "documentos": [
+       "DOC-086"
+      ],
+      "secoes": [
+       "4.3.3",
+       "5.1"
+      ]
+     }
+    },
+    {
+     "id": "5.2",
+     "texto": "A rotina de segurança (condução, horários, efetivo) é planejada para assegurar a frequência às atividades educacionais.",
+     "nivelDecisao": "Unidade",
+     "g2": {
+      "encontrou": "A execução penal segue outro ritmo; a falta de efetivo e o trânsito interno dificultam conduzir os estudantes.",
+      "documentos": [
+       "DOC-096",
+       "DOC-093"
+      ],
+      "secoes": [
+       "4.3.3",
+       "5.3"
+      ]
+     }
+    },
+    {
+     "id": "5.3",
+     "texto": "Há procedimento que comunica a escola de destino nas transferências e leva junto os registros escolares do estudante.",
+     "nivelDecisao": "Todas as instâncias",
+     "g2": {
+      "encontrou": "A continuidade dos transferidos está prevista, mas nenhum documento descreve mecanismo que acompanhe o estudante..",
+      "documentos": [
+       "DOC-086",
+       "DOC-093"
+      ],
+      "secoes": [
+       "4.3.3",
+       "5.3",
+       "5.6"
+      ]
+     }
+    },
+    {
+     "id": "5.4",
+     "texto": "Há articulação com a rede de ensino externa para a continuidade dos estudos após a saída do sistema prisional.",
+     "nivelDecisao": "Gestão educacional",
+     "g2": {
+      "encontrou": "A continuidade depende da articulação com a rede externa; o corpus não informa o que ocorre com a trajetória após a saída.",
+      "documentos": [
+       "DOC-093"
+      ],
+      "secoes": [
+       "4.2",
+       "4.3.2"
+      ]
+     }
+    }
+   ],
+   "linhaSoma": "Soma da D5: ______   Itens respondidos: ______   Itens com NS: ______   Nível: ______   (   ) provisório",
+   "leituras": [
+    {
+     "nivel": 1,
+     "leitura": [
+      [
+       "O que indica",
+       "A continuidade dos estudos depende de iniciativas isoladas; transferências, horários e escolta interrompem o percurso."
+      ],
+      [
+       "Risco",
+       "A escola pode continuar funcionando enquanto o estudante perde o que já cursou."
+      ]
+     ],
+     "orientacoes": [
+      "Tornar públicos os critérios de seleção e matrícula.",
+      "Planejar a rotina de condução e o efetivo considerando as atividades educacionais, porque a assistência educacional só se efetiva com a atuação da Polícia Penal.",
+      "Criar procedimento que conecte a escola de origem à de destino nas transferências."
+     ]
+    },
+    {
+     "nivel": 2,
+     "leitura": [
+      [
+       "O que já ajuda",
+       "Já há previsões e alguns procedimentos para a continuidade."
+      ],
+      [
+       "O que ainda falta",
+       "A oferta continua, mas a trajetória do estudante ainda não o acompanha de forma regular nas transferências e na saída."
+      ]
+     ],
+     "orientacoes": [
+      "Completar o procedimento entre escola de origem e de destino, para além do registro.",
+      "Articular a saída do sistema prisional com a rede de ensino externa."
+     ]
+    },
+    {
+     "nivel": 3,
+     "leitura": [
+      [
+       "O que foi conquistado",
+       "Há procedimentos que acompanham o estudante na entrada, nas movimentações e na saída."
+      ],
+      [
+       "Ponto de atenção",
+       "Os registros que acompanham o estudante também o seguem e precisam de regras próprias (veja a D6); a continuidade depois da saída depende também da rede de ensino externa."
+      ]
+     ],
+     "orientacoes": [
+      "Acompanhar a continuidade dos estudos após a saída, com a rede externa.",
+      "Submeter os registros escolares que acompanham o estudante às regras próprias de dados escolares (veja a D6)."
+     ]
+    }
+   ],
+   "g1": {
+    "niveis": [
+     {
+      "nivel": 1,
+      "leitura": [
+       [
+        "Riscos indicados pelo referencial",
+        "A execução penal tem um ritmo próprio, que nunca foi pensado para a aprendizagem (4.3.3), e a aula disputa o tempo com outras atividades, como na escolha entre escola e banho de sol registrada por Centenaro (2014). A remição faz da educação uma moeda de troca entre tempo de estudo e tempo de prisão (Borborema; Peretta, 2023)."
+       ],
+       [
+        "Implicações para o direito à ressocialização",
+        "Rompe-se a continuidade formativa nas movimentações, nas transferências e na saída (Cap. 6)."
+       ]
+      ],
+      "orientacoes": [
+       "Tornar públicos os critérios de seleção e matrícula (4.3.3).",
+       "Planejar a rotina de condução e o efetivo considerando as atividades educacionais, porque a assistência educacional só se efetiva com a atuação da Polícia Penal (5.6).",
+       "Criar procedimento que conecte a escola de origem à de destino nas transferências (5.6)."
+      ]
+     },
+     {
+      "nivel": 2,
+      "leitura": [
+       [
+        "O que favorece",
+        "Modelos mediados por tecnologias podem ampliar a continuidade educacional diante de transferências e interrupções da rotina prisional (Vryonides, 2016; Chalatsis, 2016)."
+       ],
+       [
+        "O que ainda arrisca",
+        "Continuidade da oferta não é continuidade da trajetória: a avaliação antes da saída registra o que foi aprendido, mas não o prosseguimento no destino (4.3.3)."
+       ]
+      ],
+      "orientacoes": [
+       "Completar o procedimento entre escola de origem e de destino, para além do registro (5.6).",
+       "Articular a saída do sistema prisional com a rede de ensino externa (4.2)."
+      ]
+     },
+     {
+      "nivel": 3,
+      "leitura": [
+       [
+        "O que foi conquistado",
+        "A trajetória acompanha o estudante, como pedem as políticas articuladas e permanentes de Onofre e Julião (2013); a educação pode ocupar um lugar de proteção e de construção de novas possibilidades de existência (Borborema; Peretta, 2023), na direção da pedagogia da resiliência de Pereira (2018)."
+       ],
+       [
+        "Ponto de atenção",
+        "Os registros que acompanham o estudante também o seguem: a vigilância passa a acompanhar sujeitos e atividades de modo cada vez mais contínuo (Bauman; Lyon, 2013); e a reintegração depende também da sociedade que recebe (Baratta, 2011)."
+       ]
+      ],
+      "orientacoes": [
+       "Acompanhar a continuidade dos estudos após a saída, com a rede externa (4.2; 5.6).",
+       "Submeter os registros escolares que acompanham o estudante às regras próprias de dados escolares (ver D6)."
+      ]
+     }
+    ],
+    "categoria": "5. Governo institucional do acesso educacional.",
+    "resultado": "Acesso regulado por seleção, matrícula, autorização e movimentação; alta rotatividade; continuidade dos transferidos prevista, mas sem mecanismo demonstrado (4.2; 4.3.3)."
+   }
+  },
+  {
+   "id": "D6",
+   "nome": "Arquitetura da conexão e dados escolares",
+   "itens": [
+    {
+     "id": "6.1",
+     "texto": "As regras técnicas de segurança da conexão educacional (rede, filtros, rastreabilidade) estão documentadas.",
+     "nivelDecisao": "Gestão penitenciária",
+     "g2": {
+      "encontrou": "O corpus não permite reconstruir como foram definidos os parâmetros técnicos da arquitetura.",
+      "documentos": [
+       "DOC-093"
+      ],
+      "secoes": [
+       "4.3.1",
+       "5.2"
+      ]
+     }
+    },
+    {
+     "id": "6.2",
+     "texto": "Cada restrição ao uso pedagógico das tecnologias tem justificativa de segurança registrada e é revista periodicamente.",
+     "nivelDecisao": "Todas as instâncias",
+     "g2": {
+      "encontrou": "Os documentos não informam quem definiu os limites nem os critérios de sua revisão.",
+      "documentos": [
+       "DOC-093"
+      ],
+      "secoes": [
+       "4.3.2",
+       "5.2"
+      ]
+     }
+    },
+    {
+     "id": "6.3",
+     "texto": "Docentes e estudantes têm canal para propor ajustes nos limites e nos usos do ambiente digital.",
+     "nivelDecisao": "Escola e unidade",
+     "g2": {
+      "encontrou": "O corpus não identifica participação dos estudantes nem o modo como docentes e estudantes podem questionar os limites.",
+      "documentos": [
+       "DOC-093"
+      ],
+      "secoes": [
+       "4.3.1",
+       "4.3.2"
+      ]
+     }
+    },
+    {
+     "id": "6.4",
+     "texto": "Há regras sobre guarda, acesso, prazo e finalidade dos dados escolares gerados no ambiente digital, distintas das regras de controle de segurança.",
+     "nivelDecisao": "Todas as instâncias",
+     "g2": {
+      "encontrou": "Os documentos silenciam sobre quem guarda os dados escolares, por quanto tempo e com que finalidade.",
+      "documentos": [
+       "DOC-093"
+      ],
+      "secoes": [
+       "5.2",
+       "5.5",
+       "5.6"
+      ]
+     }
+    }
+   ],
+   "linhaSoma": "Soma da D6: ______   Itens respondidos: ______   Itens com NS: ______   Nível: ______   (   ) provisório",
+   "leituras": [
+    {
+     "nivel": 1,
+     "leitura": [
+      [
+       "O que indica",
+       "A conexão tem limites que não foram explicados por escrito, e a escola não participa de sua definição."
+      ],
+      [
+       "Risco",
+       "Restrições sem justificativa tendem a se tornar permanentes, e os dados escolares podem acabar servindo ao controle."
+      ]
+     ],
+     "orientacoes": [
+      "Documentar as regras técnicas de segurança e registrar a justificativa de cada restrição ao uso pedagógico.",
+      "Estabelecer regras próprias para os dados escolares, que separem o acompanhamento pedagógico do controle."
+     ]
+    },
+    {
+     "nivel": 2,
+     "leitura": [
+      [
+       "O que já ajuda",
+       "Há um ambiente conectado que funciona dentro das exigências de segurança: o controle também organiza o acesso."
+      ],
+      [
+       "O que ainda falta",
+       "Sem canal de participação e sem revisão regular, o desenho técnico continua decidindo sozinho o que é possível ensinar."
+      ]
+     ],
+     "orientacoes": [
+      "Instituir canal para que docentes e estudantes proponham ajustes nos limites e nos usos do ambiente digital.",
+      "Revisar as restrições periodicamente, distinguindo segurança de controle: nem desqualificar as exigências de segurança, nem aceitar qualquer restrição como pedagogicamente necessária."
+     ]
+    },
+    {
+     "nivel": 3,
+     "leitura": [
+      [
+       "O que foi conquistado",
+       "Segurança e escola definem juntas os limites, que são justificados e revistos, e os dados escolares têm regras próprias."
+      ],
+      [
+       "Ponto de atenção",
+       "Uma rede fechada não oferece as mesmas experiências da internet aberta: o limite da própria prisão permanece."
+      ]
+     ],
+     "orientacoes": [
+      "Manter a revisão conjunta dos limites e ampliar, dentro das exigências de segurança, as experiências de pesquisa, produção e autoria.",
+      "Acompanhar o uso efetivo dos dados escolares segundo as regras definidas."
+     ]
+    }
+   ],
+   "g1": {
+    "niveis": [
+     {
+      "nivel": 1,
+      "leitura": [
+       [
+        "Riscos indicados pelo referencial",
+        "Quando a tecnologia entra na prisão, a lógica disciplinar do confinamento e a do controle por dados se sobrepõem (Bauman; Lyon, 2013; Deleuze, 1992), e à barreira física soma-se uma barreira digital (2.4). Sem regras próprias, os serviços educacionais podem ser convertidos em instrumentos de vigilância (Saraiva, 2022), e o registro escolar funciona como documento para uma utilização eventual (Foucault, 1999)."
+       ],
+       [
+        "Implicações para o direito à ressocialização",
+        "A autonomia permanece condicionada, e a participação em ambientes digitais mais amplos fica fora de alcance (5.5; Cap. 6)."
+       ]
+      ],
+      "orientacoes": [
+       "Documentar as regras técnicas de segurança e registrar a justificativa de cada restrição ao uso pedagógico (Cap. 6).",
+       "Estabelecer regras próprias para os dados escolares, que separem o acompanhamento pedagógico do controle (5.5; 5.6)."
+      ]
+     },
+     {
+      "nivel": 2,
+      "leitura": [
+       [
+        "O que favorece",
+        "Ambientes fechados e conectividade restrita viabilizam o acesso onde a internet aberta não é admitida (Farley; Murphy; Bedford, 2014); os requisitos de segurança atuam ao mesmo tempo como condição e restrição (Maloma; Sibiya; Chibueze, 2026). Com Foucault (1999), o poder também produz realidade (5.7)."
+       ],
+       [
+        "O que ainda arrisca",
+        "Sem canal de participação e sem revisão, o desenho técnico decide sozinho o que é possível ensinar, e os dados escolares seguem sem regra própria (4.3.2; 5.5)."
+       ]
+      ],
+      "orientacoes": [
+       "Instituir canal para que docentes e estudantes proponham ajustes nos limites e nos usos do ambiente digital (4.3.2; 4.3.5).",
+       "Revisar as restrições periodicamente, distinguindo segurança de controle: nem desqualificar as exigências de segurança, nem aceitar qualquer restrição como pedagogicamente necessária (Cap. 6)."
+      ]
+     },
+     {
+      "nivel": 3,
+      "leitura": [
+       [
+        "O que foi conquistado",
+        "Segurança e escola definem juntas os limites, reformulando o ambiente para cumprir as exigências de segurança, em vez de restringir a formação (Siqueira; Oliveira; Amado, 2024); para Feenberg (2013a), democratizar a tecnologia depende de iniciativa e participação (5.7)."
+       ],
+       [
+        "Ponto de atenção",
+        "A rede isolada deixa fora de alcance a participação em ambientes abertos que Lévy (1999) considera decisiva; o limite maior é o da própria prisão, que a tecnologia atenua sem desfazer (5.5)."
+       ]
+      ],
+      "orientacoes": [
+       "Manter a revisão conjunta dos limites e ampliar, dentro das exigências de segurança, as experiências de pesquisa, produção e autoria (5.6).",
+       "Acompanhar o uso efetivo dos dados escolares segundo as regras definidas (5.5)."
+      ]
+     }
+    ],
+    "categoria": "6. Arquitetura digital controlada e autonomia condicionada.",
+    "resultado": "A arquitetura de controle tornou a conexão possível e definiu seus limites; silêncio sobre quem define esses limites e sobre o destino dos dados escolares (4.3.2; 5.5)."
+   }
+  },
+  {
+   "id": "D7",
+   "nome": "Avaliação e expansão da oferta",
+   "itens": [
+    {
+     "id": "7.1",
+     "texto": "A oferta digital em curso tem avaliação de aprendizagem e de letramento digital.",
+     "nivelDecisao": "Escola e gestão educacional",
+     "g2": {
+      "encontrou": "O registro da atividade comprova que ela foi realizada, mas não o que foi aprendido.",
+      "documentos": [
+       "DOC-093"
+      ],
+      "secoes": [
+       "4.3.4"
+      ]
+     }
+    },
+    {
+     "id": "7.2",
+     "texto": "Os indicadores acompanhados incluem aprendizagem, conclusão de etapas e continuidade das trajetórias, além de matrículas e presenças.",
+     "nivelDecisao": "Gestão educacional e penitenciária",
+     "g2": {
+      "encontrou": "As metas são medidas por participação, sem indicador de aprendizagem, com risco de mascaramento estatístico.",
+      "documentos": [
+       "DOC-060"
+      ],
+      "secoes": [
+       "4.3.4",
+       "5.5"
+      ]
+     }
+    },
+    {
+     "id": "7.3",
+     "texto": "Os resultados da oferta são registrados em relatório.",
+     "nivelDecisao": "Gestão educacional e penitenciária",
+     "g2": {
+      "encontrou": "O corpus descreve a organização da oferta, mas não apresenta registros de seus resultados.",
+      "documentos": [
+       "DOC-093"
+      ],
+      "secoes": [
+       "4.2",
+       "4.3.4"
+      ]
+     }
+    },
+    {
+     "id": "7.4",
+     "texto": "A decisão de expandir a oferta para novas unidades considera os resultados da avaliação da oferta em curso.",
+     "nivelDecisao": "Todas as instâncias",
+     "g2": {
+      "encontrou": "A expansão foi anunciada sem resultados registrados; avaliar antes de multiplicar.",
+      "documentos": [
+       "DOC-072",
+       "DOC-093"
+      ],
+      "secoes": [
+       "4.3.4",
+       "5.6"
+      ]
+     }
+    }
+   ],
+   "linhaSoma": "Soma da D7: ______   Itens respondidos: ______   Itens com NS: ______   Nível: ______   (   ) provisório",
+   "leituras": [
+    {
+     "nivel": 1,
+     "leitura": [
+      [
+       "O que indica",
+       "A oferta é acompanhada pelo que se conta (matrículas, acessos, presenças), e não pelo que se aprende."
+      ],
+      [
+       "Risco",
+       "A pessoa pode constar como estudante sem que se saiba o que aprendeu, e a expansão pode multiplicar vagas sem saber o que elas produzem."
+      ]
+     ],
+     "orientacoes": [
+      "Definir uma avaliação de aprendizagem e de letramento digital para a oferta em curso.",
+      "Incluir entre os indicadores ao menos um de aprendizagem e um de continuidade da trajetória.",
+      "Condicionar a decisão de expandir à existência de resultados registrados."
+     ]
+    },
+    {
+     "nivel": 2,
+     "leitura": [
+      [
+       "O que já ajuda",
+       "Já há registro de resultados, o que permite rever a oferta."
+      ],
+      [
+       "O que ainda falta",
+       "Ainda se confunde o que mostra que a oferta está em execução (presença, acesso, carga horária) com o que mostra aprendizagem."
+      ]
+     ],
+     "orientacoes": [
+      "Separar, nos relatórios, os registros de execução dos resultados de aprendizagem.",
+      "Registrar os resultados em relatório periódico.",
+      "Usar os resultados na decisão de expandir, verificando em cada nova unidade as condições da D3."
+     ]
+    },
+    {
+     "nivel": 3,
+     "leitura": [
+      [
+       "O que foi conquistado",
+       "A oferta é avaliada pelo que os estudantes aprendem, e a expansão depende desses resultados."
+      ],
+      [
+       "Ponto de atenção",
+       "Nem uma boa avaliação de aprendizagem mostra, sozinha, efeitos sobre a vida após a prisão: essa é uma pergunta para outras pesquisas."
+      ]
+     ],
+     "orientacoes": [
+      "Revisar periodicamente se os indicadores continuam a dizer o que os estudantes aprendem, e não apenas quantos participam.",
+      "Acompanhar a trajetória dos estudantes após transferências e saída (veja a D5).",
+      "Registrar e compartilhar a experiência como referência, sem tomar a expansão como fim em si."
+     ]
+    }
+   ],
+   "g1": {
+    "niveis": [
+     {
+      "nivel": 1,
+      "leitura": [
+       [
+        "Riscos indicados pelo referencial",
+        "Quando o cumprimento de metas se mede pela contagem de participantes, a literatura aponta o risco de mascaramento estatístico da educação (Santos; Peralta, 2024; Cruz; Bernardi, 2024); O’Neil (2020) observa que os sistemas penitenciários tendem a usar seus dados para justificar o funcionamento, e não para questioná-lo (Cap. 6)."
+       ],
+       [
+        "Implicações para o direito à ressocialização",
+        "A pessoa pode constar como estudante sem que se saiba o que aprende; permanece a questão de Pereira (2018), sobre uma educação para reduzir o tempo de prisão ou para a vivência de um tempo pleno de aprendizagens (5.5)."
+       ]
+      ],
+      "orientacoes": [
+       "Definir uma avaliação de aprendizagem e de letramento digital para a oferta em curso (5.6).",
+       "Incluir entre os indicadores ao menos um de aprendizagem e um de continuidade da trajetória (5.5; Cap. 6).",
+       "Condicionar a decisão de expandir à existência de resultados registrados (5.6)."
+      ]
+     },
+     {
+      "nivel": 2,
+      "leitura": [
+       [
+        "O que favorece",
+        "O registro de resultados permite rever a política e comprovar a execução da oferta (4.3.4)."
+       ],
+       [
+        "O que ainda arrisca",
+        "Tomar o que o instrumento registra (presença, acesso, carga horária) como equivalente ao que a experiência educativa produziu (4.3.4); as metas do Plano Nacional Pena Justa não têm indicador de aprendizagem (5.5)."
+       ]
+      ],
+      "orientacoes": [
+       "Separar, nos relatórios, os registros de execução dos resultados de aprendizagem (4.3.4).",
+       "Registrar os resultados em relatório periódico (4.3.4).",
+       "Usar os resultados na decisão de expandir, verificando em cada nova unidade as condições da D3 (5.6)."
+      ]
+     },
+     {
+      "nivel": 3,
+      "leitura": [
+       [
+        "O que foi conquistado",
+        "A oferta é avaliada pelo que os estudantes aprendem, e a expansão leva consigo formação, e não apenas vagas (5.6); os dados passam a servir para questionar a oferta (Cap. 6)."
+       ],
+       [
+        "Ponto de atenção",
+        "Os efeitos sobre a ressocialização e a reincidência não se demonstram por este instrumento; a literatura diverge (Baratta, 2011; Pereira, 2018; Siqueira; Oliveira; Amado, 2024), e a pergunta permanece legítima para investigação (5.7)."
+       ]
+      ],
+      "orientacoes": [
+       "Revisar periodicamente se os indicadores continuam a dizer o que os estudantes aprendem, e não apenas quantos participam (Cap. 6).",
+       "Acompanhar a trajetória dos estudantes após transferências e saída (ver D5).",
+       "Registrar e compartilhar a experiência como referência, sem tomar a expansão como fim em si (5.5)."
+      ]
+     }
+    ],
+    "categoria": "7. Experimentalidade, escala e continuidade da oferta digital.",
+    "resultado": "Piloto com uma turma e expansão anunciada sem resultados registrados; metas medidas por participação, sem indicador de aprendizagem (4.3.4; 5.5)."
+   }
+  }
+ ],
+ "planoExemplo": {
+  "colunas": [
+   "Item",
+   "O que fazer",
+   "Quem responde",
+   "Com quem articular",
+   "Prazo",
+   "Registro que vai mostrar a mudança"
+  ],
+  "linha": [
+   "5.3 (exemplo)",
+   "Criar procedimento que comunique a escola de destino nas transferências e leve os registros escolares do estudante",
+   "Escola e direção da unidade",
+   "Todas as instâncias (gestão educacional e penitenciária)",
+   "Definido pela equipe, antes da próxima aplicação",
+   "Documento que formaliza o procedimento de transferência"
+  ],
+  "celulas": [
+   [
+    "5.3",
+    "(exemplo)"
+   ],
+   [
+    "Criar procedimento que comunique a escola de destino nas transferências e leve os registros escolares do estudante"
+   ],
+   [
+    "Escola e direção da unidade"
+   ],
+   [
+    "Todas as instâncias (gestão educacional e penitenciária)"
+   ],
+   [
+    "Definido pela equipe, antes da próxima aplicação"
+   ],
+   [
+    "Documento que formaliza o procedimento de transferência"
+   ]
+  ]
+ },
+ "secao58": {
+  "titulo": "5.8 Fresta Digital: checklist diagnóstico das condições institucionais para o uso pedagógico das tecnologias digitais na educação prisional",
+  "fresta": "O checklist entregue poderá ser utilizado pelos gestores tal como apresentado, pois cada item deriva de um resultado da pesquisa. Será também disponibilizado em versão digital de acesso aberto, denominada Fresta Digital (www.frestadigital.com.br), que gerará o perfil, as orientações e o plano de ação para impressão, sem armazenar as respostas das unidades. O nome retoma a imagem das prisões como bolhas analógicas (Toreld; Foss, 2024): se o projeto do CPP abriu, no Distrito Federal, uma fresta nessa bolha, dentro dos limites fixados pelos documentos (seção 5.1), o instrumento busca qualificar as condições dessa abertura.",
+  "limites": "Os limites do instrumento são os mesmos da pesquisa que o originou. A análise documental mostra o que as instituições preveem, e não necessariamente o que praticam. Por isso, o checklist registra as condições informadas por quem responde, e não as condições observadas. Como foi elaborado a partir do caso do Distrito Federal, parte dos itens reflete a divisão de responsabilidades entre SEEDF, Seape/DF e o CED 01 de Brasília. Além disso, embora fundamentado nos resultados da pesquisa e no referencial teórico, com cada item rastreável até sua origem (Quadro G2), o instrumento ainda não foi submetido à validação empírica. Isso não compromete sua apresentação como produto técnico, mas delimita seu alcance e indica uma perspectiva de continuidade da pesquisa.",
+  "versao": "A versão apresentada no Apêndice F constitui a versão de referência do instrumento (versão 1.0), derivada desta pesquisa. Estudos futuros poderão submetê-la à validação empírica, reunindo avaliações de gestores, professores, policiais penais e pesquisadores e, observados os procedimentos éticos próprios da pesquisa com pessoas privadas de liberdade, a perspectiva dos estudantes, seja por meio da escola, seja junto a eles. O formato digital favorecerá essa continuidade, pois permitirá incorporar os aprimoramentos daí decorrentes em novas versões, sem perder a rastreabilidade que vincula os itens aos resultados. Essa abertura à participação é coerente com o referencial da pesquisa: se a democratização da tecnologia depende \"de iniciativa e participação\" (Feenberg, 2013a, p. 90) e se adequá-la exige ajustá-la às condições e aos sujeitos (Dagnino; Brandão; Novaes, 2010), o próprio instrumento deve permanecer aberto a quem o utiliza. Com o tempo, as aplicações do instrumento poderão subsidiar um sistema de acompanhamento das condições da oferta educacional.",
+  "indiceUnico1": "Esse acompanhamento não deve se transformar em um índice único. A pesquisa apresenta três razões para isso. Primeiro, as condições não se compensam. As tecnologias digitais são uma possibilidade condicionada (seção 4.3.5): o uso pedagógico depende de várias condições ao mesmo tempo, e a ausência de uma delas trava as demais. Uma média esconderia justamente essa condição, repetindo o risco de mascaramento estatístico discutido na seção 5.5.",
+  "indiceUnico2": "Segundo, a análise não hierarquizou as categorias. Não há, portanto, base para atribuir pesos diferentes às dimensões. Terceiro, um índice único favoreceria a classificação das unidades e transformaria o diagnóstico em mais um instrumento de controle, embora sua finalidade seja orientar o planejamento. Por isso, o resultado é apresentado como um perfil por dimensão, capaz de indicar onde agir primeiro.",
+  "escalaJustificativa": "Cada item utiliza uma escala de estágios: sem registro (0); previsto em norma, plano ou projeto (1); em implementação, com execução parcial ou ainda sem responsável e registro regular (2); e institucionalizado, em execução regular, com responsável, registro e revisão (3). A escala mantém uma distinção central da análise: aquilo que está previsto não é necessariamente aquilo que foi implementado. Uma resposta de “sim” ou “não” eliminaria essa diferença, enquanto uma escala de concordância mediria opiniões, e não a situação da instituição.",
+  "nsJustificativa": "A opção “não sei informar” não recebe pontuação, pois a falta de informação não equivale à ausência da condição; quando houver itens assim, o nível da dimensão é calculado apenas com os itens respondidos e apresentado como provisório. Há também um campo opcional para registrar o documento que comprova a resposta, seguindo a lógica da análise documental. A soma dos quatro itens posiciona a unidade, em cada dimensão, em um de três níveis: condições iniciais (0 a 4 pontos), quando as condições estão, em média, no máximo previstas; em construção (5 a 8); e articuladas (9 a 12), quando a maior parte delas já está em implementação ou institucionalizada. Com esse perfil, o gestor identifica, dimensão por dimensão, as condições que já existem e as que ainda precisam ser criadas, o que orienta o planejamento."
+ }
+}
