@@ -64,7 +64,7 @@ export const UI = {
   fundNivelAtual: (n) => `Nível desta aplicação: ${n}. A linha correspondente está destacada no primeiro quadro.`,
   fundAtualMarca: "nível desta aplicação",
   fundPaginaCompleta: "Abrir a página completa da Fundamentação",
-  fechar: "Fechar",
+  fecharJanela: "Fechar",
   leituraTitulo: "Leitura e orientações por dimensão",
   orientacoes: "Orientações",
   prioTitulo: "Por onde começar",

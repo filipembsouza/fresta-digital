@@ -288,6 +288,8 @@ dialog.dlgFund[open]{display:flex;flex-direction:column}
 .dlgFundTopo{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;border-bottom:1px solid var(--bd)}
 .dlgFundTopo h2{font-size:clamp(19px,2.4vw,24px)}
 .dlgFundCorpo{overflow:auto;padding:18px 22px 22px;display:flex;flex-direction:column;gap:14px}
+.dlgFundCorpo>*{flex-shrink:0}
+.dlgFundCorpo .tblwrap{overflow-x:auto;overflow-y:visible}
 table.g tr.atual>*{background:var(--surf)}
 table.g tr.atual>th{box-shadow:inset 4px 0 0 var(--acc)}
 .tagAtual{display:inline-block;margin-top:6px;padding:2px 8px;border-radius:999px;background:var(--acc);color:var(--onacc);font-size:12px;font-weight:700}

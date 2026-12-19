@@ -562,7 +562,7 @@ function abrirFund(id, origem) {
   dlg.showModal();
   $("dlgFundCorpo").scrollTop = 0;
 }
-$("dlgFundFechar").textContent = UI.fechar;
+$("dlgFundFechar").textContent = UI.fecharJanela;
 $("dlgFundFechar").addEventListener("click", () => $("dlgFund").close());
 $("dlgFund").addEventListener("click", (e) => {
   if (e.target === e.currentTarget || e.target.closest('a[href^="#"]')) $("dlgFund").close();
