@@ -7,6 +7,7 @@
 <meta name="claude:search" content="Fresta Digital é um checklist diagnóstico, em português, das condições institucionais para o uso pedagógico das tecnologias digitais na educação prisional. Escola e direção da unidade marcam o estágio de 28 itens em sete dimensões e recebem um perfil por dimensão, leituras, orientações, plano de ação e relatório em PDF. Visual em azul profundo com a imagem de uma fresta de luz numa parede; nenhuma resposta é armazenada.">
 <meta name="description" content="Checklist diagnóstico das condições institucionais para o uso pedagógico das tecnologias digitais na educação prisional. Gratuito, de acesso aberto e sem armazenamento de respostas.">
 <meta name="theme-color" content="#071A3D">
+<script>(function(){try{var t=localStorage.getItem("fresta-tema");if(t==="claro"||t==="escuro"){document.documentElement.dataset.theme=t==="claro"?"light":"dark";}}catch(e){}})();</script>
 <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="content/checklist-v1.0.json" as="fetch" type="application/json" crossorigin>
@@ -24,6 +25,7 @@
     <span class="prog" id="prog" hidden><span id="progTxt"></span><span class="bar" aria-hidden="true"><i id="progBar"></i></span></span>
     <button class="menubtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span id="menuTxt">Menu</span></button>
     <nav class="nav" id="nav" aria-label="Principal"></nav>
+    <button class="temabtn" id="temaBtn" type="button"></button>
   </div>
 </header>
 <main id="conteudo" tabindex="-1">

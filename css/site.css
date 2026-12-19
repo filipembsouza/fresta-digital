@@ -76,6 +76,8 @@ button,input,textarea,select{font:inherit;color:inherit}
 .prog{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink2)}
 .prog .bar{width:110px;height:8px;border-radius:4px;background:var(--surf);overflow:hidden;display:block}
 .prog .bar i{display:block;height:100%;background:var(--acc);width:0}
+.temabtn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;border:2px solid var(--ink);border-radius:10px;background:var(--bg);color:var(--ink);cursor:pointer}
+.temabtn:hover{background:var(--surf)}
 .menubtn{display:none;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:10px;background:var(--bg);color:var(--ink);font-weight:700;cursor:pointer;margin-left:auto}
 @media(max-width:900px){
   .top .wrap{gap:6px 12px;padding-block:8px}
