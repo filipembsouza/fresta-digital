@@ -276,7 +276,6 @@ function telaResultado() {
   const [pT, pI] = partir(C.textos.porOndeComecar);
   const volta = m === 0 ? ["#identificacao", UI.comecar] : m < 28 ? [primeiraPendente(), UI.continuarPreenchimento] : ["#d1", UI.revisarRespostas];
   return `<section class="dark band"><div class="wrap stack" style="gap:18px">
-  <div><a class="btn sm ghost" href="${volta[0]}">${SETA_VOLTAR}${esc(volta[1])}</a></div>
   <div class="row" style="justify-content:space-between;align-items:baseline"><h1 tabindex="-1" style="color:#FFFFFF">${esc(UI.resultadoTitulo)}</h1><span class="muted small">${esc(UI.contagem(m, nsTotal()))}</span></div>
   <p class="measure muted">${esc(UI.resultadoIntro)}</p>
   <div class="profile">
@@ -289,6 +288,7 @@ function telaResultado() {
     }).join("")}
     <div class="legend">${C.niveis.map((n) => `<span><i class="lv${n.nivel}"></i>Nível ${n.nivel} – ${esc(n.nome)}</span>`).join("")}<span><i style="border:2px dashed currentColor"></i>${esc(UI.status.provisorio)} (há NS)</span></div>
   </div>
+  ${m ? `<div class="proximo"><div><strong>${esc(UI.proximoTitulo)}</strong><p>${esc(UI.proximoTexto)}</p></div><button class="btn light sm" type="button" data-act="ir" data-alvo="porOndeComecar">${esc(UI.irPrioridades)}${SETA_BAIXO}</button></div>` : ""}
 </div></section>
 <section class="band"><div class="wrap stack" style="gap:18px">
   ${m === 0 ? `<div class="pend">${esc(UI.semRespostas)} <a href="#identificacao">${esc(UI.comecar)}</a></div>` : pend.length ? `<div class="pend"><strong>${esc(UI.pendTitulo)}.</strong> ${esc(UI.pendTexto)}<br>${pend.map(({ d }) => `<a href="#${d.id.toLowerCase()}">${esc(d.id)}: ${esc(d.itens.filter((it) => !S.r[it.id]?.v).map((it) => it.id).join(", "))}</a>`).join(" · ")}</div>` : ""}
@@ -298,7 +298,7 @@ function telaResultado() {
   <div class="cards">${R.map(({ d, c }) => cartao(d, c)).join("")}</div>
   ${m ? `<div class="ex stack" style="gap:10px"><h3>${esc(UI.guardarTitulo)}</h3><p style="margin:0">${esc(UI.guardarTexto)}</p><div class="row"><button class="btn main" type="button" data-act="pdf">${esc(UI.baixarPdf)}</button></div></div>` : ""}
 </div></section>
-<section class="dark band"><div class="wrap stack" style="gap:16px">
+<section class="dark band" id="porOndeComecar" tabindex="-1"><div class="wrap stack" style="gap:16px">
   <h2 style="color:#FFFFFF">${esc(UI.prioTitulo)}</h2>
   <p class="measure muted">${esc(pI)}</p>
   ${sug.length ? `<fieldset class="opts" id="prio"><legend style="color:#DCE7FF" id="prioLeg">${esc(UI.prioLegenda(esc3.length))}</legend><div class="prio">${sug.map((s) => {
@@ -307,7 +307,7 @@ function telaResultado() {
     const on = esc3.includes(s.id);
     return `<label><input type="checkbox" value="${s.id}" data-prio${on ? " checked" : ""}${!on && esc3.length >= 3 ? " disabled" : ""}><span><b>${esc(s.id)}</b><span class="small">${esc(mot)}</span></span></label>`;
   }).join("")}</div></fieldset>` : `<p class="muted">${esc(m ? UI.prioVazio : UI.prioSemRespostas)}</p>`}
-  ${m ? `<div class="row"><button class="btn light" type="button" data-act="levar">${esc(UI.levarPlano)}</button></div>` : ""}
+  <div class="row navfim"><a class="btn ghost" href="${volta[0]}">${m ? SETA_VOLTAR : ""}${esc(volta[1])}</a>${m ? `<button class="btn light" type="button" data-act="levar">${esc(UI.levarPlano)}${SETA_AVANCAR}</button>` : ""}</div>
 </div></section>`;
 }
 function cartao(d, c) {
@@ -339,7 +339,6 @@ function telaPlano() {
   const [rT, rQ] = partir(C.textos.reflexaoFinal);
   const ids = C.dimensoes.flatMap((d) => d.itens.map((it) => it.id));
   return `<section class="band"><div class="wrap stack" style="gap:18px">
-  <div><a class="btn sm" href="#resultado">${SETA_VOLTAR}${esc(UI.voltarResultado)}</a></div>
   <h1 tabindex="-1">${esc(UI.planoTitulo)}</h1>
   <p class="measure">${esc(UI.planoIntro)}</p>
   <div class="ex"><strong>${esc(UI.exemploTitulo)}</strong><dl>${ex.colunas.map((col, i) => `<dt>${esc(col)}</dt><dd>${esc(ex.linha[i])}</dd>`).join("")}</dl><p class="tiny muted" style="margin:8px 0 0">${esc(C.textos.fonteF3.replace(/\s*A primeira linha[^.]*\.\s*$/, ""))}</p></div>
@@ -352,7 +351,6 @@ function telaPlano() {
     <ul style="list-style:none;padding:0;margin:0;display:grid;gap:6px" id="reflexaoLista">${(C.textos.reflexaoPerguntas || []).map((q) => `<li>${esc(q)}</li>`).join("")}</ul>
     <label class="f" for="reflexao">${esc(UI.reflexaoCampo)}<textarea id="reflexao" data-reflexao aria-describedby="reflexaoIntro reflexaoLista">${esc(S.reflexao)}</textarea></label>
   </div>
-  <div class="row" style="margin-top:8px"><a class="btn" href="#resultado">${SETA_VOLTAR}${esc(UI.voltarResultado)}</a></div>
 </div></section>
 <section class="report band"><div class="wrap">
   <div class="sheet" aria-hidden="true"><b>Fresta Digital – relatório</b><span style="font-size:9px;color:#55627D">Versão 1.0</span><i style="width:40%"></i><i style="width:62%"></i><i style="width:35%"></i><i style="width:20%"></i><i style="width:70%"></i><i style="width:85%"></i><i style="width:18%"></i><b>Itens e registros</b><u></u><b>Leituras e orientações</b><u></u><b>Plano de ação</b><u></u></div>
@@ -366,6 +364,7 @@ function telaPlano() {
     </div>
     <p class="small muted">${esc(UI.nadaSai)}</p>
     <p class="small muted">${esc(C.textos.nota)}</p>
+    <div class="row navfim"><a class="btn" href="#resultado">${SETA_VOLTAR}${esc(UI.voltarResultado)}</a></div>
     <div><button class="linkbtn" type="button" data-act="limpar">${esc(UI.limpar)}</button></div>
   </div>
 </div></section>`;
@@ -380,6 +379,7 @@ function linhaPlano(p, i, ids) {
 
 const SETA_VOLTAR = `<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const SETA_AVANCAR = `<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const SETA_BAIXO = `<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7.5 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const LIVRO = `<svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 4.5c2.3-1.1 5.3-1.1 7.5.6 2.2-1.7 5.2-1.7 7.5-.6v11c-2.3-1.1-5.3-1.1-7.5.6-2.2-1.7-5.2-1.7-7.5-.6zM10 5.1v11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
 
 /** Categoria, resultado e quadros G1 e G2 de uma dimensão. `atual` destaca o nível da aplicação. */
