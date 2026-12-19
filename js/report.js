@@ -142,9 +142,7 @@ function docRelatorio(C, S, exemplo) {
     { stack: C.textos.reflexaoPerguntas || [], fontSize: 9, color: CINZA, margin: [12, 2, 0, 0] },
     { text: S.reflexao || "—", fontSize: 10, margin: [0, 4, 0, 0] },
   ] });
-  content.push({ text: C.textos.nota, fontSize: 8.5, color: CINZA, margin: [0, 18, 0, 6] });
-  content.push({ text: [{ text: `${UI.citarTitulo}: `, bold: true }, UI.citar], fontSize: 8, color: CINZA });
-  content.push(blocoInstitucional());
+  content.push(fecho(C.textos.nota, 18));
   return { content, pageBreakBefore: quebra, footer: rodape(C), pageSize: "A4", pageMargins: [40, 40, 40, 44], defaultStyle: { font: "Atkinson", fontSize: 10, color: TINTA, lineHeight: 1.2 }, info: { title: "Fresta Digital – relatório", author: "Fresta Digital" } };
 }
 
@@ -196,10 +194,17 @@ function docEmBranco(C) {
   content.push({ text: T.reflexaoFinal, margin: [0, 12, 0, 4] });
   content.push({ stack: T.reflexaoPerguntas || [], margin: [12, 0, 0, 4] });
   content.push({ canvas: [0, 1, 2, 3].map((i) => ({ type: "line", x1: 0, y1: 18 + i * 20, x2: 515, y2: 18 + i * 20, lineColor: "#C9D8F5" })) });
-  content.push({ text: T.nota, fontSize: 8.5, color: CINZA, margin: [0, 14, 0, 6] });
-  content.push({ text: [{ text: `${UI.citarTitulo}: `, bold: true }, UI.citar], fontSize: 8, color: CINZA });
-  content.push(blocoInstitucional());
+  content.push(fecho(T.nota, 14));
   return { content, footer: rodape(C), pageSize: "A4", pageMargins: [40, 40, 40, 44], defaultStyle: { font: "Atkinson", fontSize: 9.5, color: TINTA, lineHeight: 1.2 }, info: { title: "Fresta Digital – checklist em branco" } };
+}
+
+/** Fecho do documento: nota, "como citar" e bloco institucional, sempre na mesma página. */
+function fecho(nota, topo) {
+  return { unbreakable: true, stack: [
+    { text: nota, fontSize: 8.5, color: CINZA, margin: [0, topo, 0, 6] },
+    { text: [{ text: `${UI.citarTitulo}: `, bold: true }, UI.citar], fontSize: 8, color: CINZA },
+    blocoInstitucional(),
+  ] };
 }
 
 let LOGO = "";
