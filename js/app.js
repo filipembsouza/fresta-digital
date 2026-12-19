@@ -310,7 +310,7 @@ function telaResultado() {
 }
 function cartao(d, c) {
   let corpo = "";
-  if (!c.completa) corpo = `<p class="calc">${esc(UI.emPreenchimento(c.marcados))}</p><p style="margin-top:8px"><a href="#${d.id.toLowerCase()}">${esc(UI.completarDim)}</a></p>`;
+  if (!c.completa) corpo = "";
   else if (!c.nivel) corpo = `<p style="margin-top:8px">${esc(UI.semNivelTexto)}</p>`;
   else {
     const l = d.leituras[c.nivel - 1];
@@ -320,8 +320,9 @@ function cartao(d, c) {
   }
   const at = itensAtencao(d.itens, resp());
   if (c.completa && at.length) corpo += `<p class="att"><strong>${esc(UI.atencao)}:</strong> ${esc(at.map((a) => `${a.id} (${a.valor})`).join(", "))}.${c.provisorio ? " " + esc(UI.provisorioNota) : ""}</p>`;
+  const acoes = `${!c.completa ? `<a class="btn sm main" href="#${d.id.toLowerCase()}">${esc(UI.completarDim)}${SETA_AVANCAR}</a>` : ""}<a class="btn sm ghost2" href="#fundamentacao-${d.id.toLowerCase()}" data-act="fund" data-dim="${d.id}" aria-haspopup="dialog">${LIVRO}${esc(UI.verFundamentacao)} da ${esc(d.id)}</a>`;
   return `<article class="card" id="card-${d.id}" tabindex="-1"><h3>${esc(d.id + ". " + d.nome)} ${nivelChip(c, true)}</h3>${corpo}
-  <p class="tiny" style="margin:12px 0 0"><a href="#fundamentacao-${d.id.toLowerCase()}" data-act="fund" data-dim="${d.id}" aria-haspopup="dialog">${esc(UI.verFundamentacao)}: ${esc(d.id)}</a></p></article>`;
+  <div class="row cardacoes">${acoes}</div></article>`;
 }
 
 function preencherLinha(id) {
@@ -332,14 +333,14 @@ function preencherLinha(id) {
 }
 
 function telaPlano() {
-  const [cT, cI] = partir(C.textos.comoUsarPlano);
   const ex = C.planoExemplo;
   const [rT, rQ] = partir(C.textos.reflexaoFinal);
   const ids = C.dimensoes.flatMap((d) => d.itens.map((it) => it.id));
   return `<section class="band"><div class="wrap stack" style="gap:18px">
+  <div><a class="btn sm" href="#resultado">${SETA_VOLTAR}${esc(UI.voltarResultado)}</a></div>
   <h1 tabindex="-1">${esc(UI.planoTitulo)}</h1>
-  <p class="measure">${esc(cI)}</p>
-  <div class="ex"><strong>${esc(UI.exemploTitulo)}</strong><dl>${ex.colunas.map((col, i) => `<dt>${esc(col)}</dt><dd>${esc(ex.linha[i])}</dd>`).join("")}</dl><p class="tiny muted" style="margin:8px 0 0">${esc(C.textos.fonteF3)}</p></div>
+  <p class="measure">${esc(UI.planoIntro)}</p>
+  <div class="ex"><strong>${esc(UI.exemploTitulo)}</strong><dl>${ex.colunas.map((col, i) => `<dt>${esc(col)}</dt><dd>${esc(ex.linha[i])}</dd>`).join("")}</dl><p class="tiny muted" style="margin:8px 0 0">${esc(C.textos.fonteF3.replace(/\s*A primeira linha[^.]*\.\s*$/, ""))}</p></div>
   <div class="tbl"><table class="plan"><caption class="sr">${esc(UI.planoTitulo)}</caption><thead><tr>${UI.colunas.map((c, i) => `<th scope="col" style="width:${[8, 28, 14, 16, 12, 18][i]}%">${esc(c)}</th>`).join("")}<th scope="col" style="width:4%"><span class="sr">Ações</span></th></tr></thead>
   <tbody id="planBody">${S.plano.length ? S.plano.map((p, i) => linhaPlano(p, i, ids)).join("") : `<tr><td colspan="7">${esc(UI.planoVazio)}</td></tr>`}</tbody></table></div>
   <div class="row"><button class="btn" type="button" data-act="add">${esc(UI.addLinha)}</button></div>
@@ -349,6 +350,7 @@ function telaPlano() {
     <ul style="list-style:none;padding:0;margin:0;display:grid;gap:6px" id="reflexaoLista">${(C.textos.reflexaoPerguntas || []).map((q) => `<li>${esc(q)}</li>`).join("")}</ul>
     <label class="f" for="reflexao">${esc(UI.reflexaoCampo)}<textarea id="reflexao" data-reflexao aria-describedby="reflexaoIntro reflexaoLista">${esc(S.reflexao)}</textarea></label>
   </div>
+  <div class="row" style="margin-top:8px"><a class="btn" href="#resultado">${SETA_VOLTAR}${esc(UI.voltarResultado)}</a></div>
 </div></section>
 <section class="report band"><div class="wrap">
   <div class="sheet" aria-hidden="true"><b>Fresta Digital – relatório</b><span style="font-size:9px;color:#55627D">Versão 1.0</span><i style="width:40%"></i><i style="width:62%"></i><i style="width:35%"></i><i style="width:20%"></i><i style="width:70%"></i><i style="width:85%"></i><i style="width:18%"></i><b>Itens e registros</b><u></u><b>Leituras e orientações</b><u></u><b>Plano de ação</b><u></u></div>
@@ -373,6 +375,10 @@ function linhaPlano(p, i, ids) {
   ${ta("oque", UI.colunas[1])}${ta("quem", UI.colunas[2])}${ta("com", UI.colunas[3])}${ta("prazo", UI.colunas[4])}${ta("registro", UI.colunas[5])}
   <td><button class="btn sm" type="button" data-act="rm" data-i="${i}" aria-label="${esc(UI.removerLinha(n))}">×</button></td></tr>`;
 }
+
+const SETA_VOLTAR = `<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const SETA_AVANCAR = `<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const LIVRO = `<svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 4.5c2.3-1.1 5.3-1.1 7.5.6 2.2-1.7 5.2-1.7 7.5-.6v11c-2.3-1.1-5.3-1.1-7.5.6-2.2-1.7-5.2-1.7-7.5-.6zM10 5.1v11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
 
 /** Categoria, resultado e quadros G1 e G2 de uma dimensão. `atual` destaca o nível da aplicação. */
 function fundBlocoHTML(d, atual = null) {
@@ -547,26 +553,87 @@ document.addEventListener("click", (e) => {
 });
 
 
-function abrirFund(id, origem) {
-  const d = C.dimensoes.find((x) => x.id === id);
-  if (!d) return;
-  const dlg = $("dlgFund");
-  if (!dlg.showModal) { location.hash = `#fundamentacao-${d.id.toLowerCase()}`; return; }
-  const c = calc(d);
-  $("dlgFundT").textContent = `${UI.fundTitulo}: ${d.id}. ${d.nome}`;
-  $("dlgFundCorpo").innerHTML = `${c.nivel ? `<p class="small muted" style="margin:0">${esc(UI.fundNivelAtual(c.nivel))}</p>` : ""}
-  ${fundBlocoHTML(d, c.nivel)}
-  <p class="tiny muted" style="margin:0">${esc(C.textos.fonteG1)}<br>${esc(C.textos.fonteG2)}</p>
+// ---------- janela da fundamentação: carrossel entre dimensões, com abas ----------
+let fundIdx = 0, fundAba = 0, toque = null;
+function fundJanelaHTML(d, atual) {
+  const niveis = d.g1.niveis.map((l) => {
+    const n = C.niveis[l.nivel - 1], eAtual = l.nivel === atual;
+    return `<details class="nivfund${eAtual ? " atual" : ""}"${eAtual || (!atual && l.nivel === 1) ? " open" : ""}>
+      <summary><strong>Nível ${n.nivel} – ${esc(n.nome)}</strong> <span class="muted small">(${esc(n.faixa)})</span>${eAtual ? ` <span class="tagAtual">${esc(UI.fundAtualMarca)}</span>` : ""}</summary>
+      <div class="cols"><div class="stack" style="gap:8px">${l.leitura.map(([k, v]) => `<p style="margin:0"><strong>${esc(k)}:</strong> ${esc(v)}</p>`).join("")}</div>
+      <div><h4>${esc(UI.orientacoes)}</h4><ul>${l.orientacoes.map((o) => `<li>${esc(o)}</li>`).join("")}</ul></div></div></details>`;
+  }).join("");
+  const origem = `<div class="tblwrap"><table class="g"><caption class="sr">${esc(UI.fundAbaOrigem)} – ${esc(d.id)}</caption><thead><tr>${UI.fundColunasG2.map((c, i) => `<th scope="col" style="width:${[6, 32, 34, 14, 14][i]}%">${esc(c)}</th>`).join("")}</tr></thead><tbody>${d.itens.map((it) => `<tr><th scope="row">${esc(it.id)}</th><td>${esc(it.texto)}</td><td>${esc(it.g2.encontrou)}</td><td>${esc(it.g2.documentos.join(", "))}</td><td>${esc(it.g2.secoes.join(", "))}</td></tr>`).join("")}</tbody></table></div>`;
+  const abas = [UI.fundAbaLeitura, UI.fundAbaOrigem];
+  return `<p style="margin:0"><strong>${esc(UI.fundCategoria)}:</strong> ${esc(d.g1.categoria)}<br><strong>${esc(UI.fundResultado)}:</strong> ${esc(d.g1.resultado)}</p>
+  <div class="abas" role="tablist" aria-label="${esc(UI.fundAbasRotulo)}">${abas.map((t, i) => `<button type="button" role="tab" id="fundAba${i}" aria-controls="fundPainel${i}" aria-selected="${fundAba === i}" tabindex="${fundAba === i ? 0 : -1}" data-aba="${i}">${esc(t)}</button>`).join("")}</div>
+  <div role="tabpanel" id="fundPainel0" aria-labelledby="fundAba0" class="stack" style="gap:10px"${fundAba === 0 ? "" : " hidden"}>${niveis}<p class="tiny muted" style="margin:0">${esc(C.textos.fonteG1)}</p></div>
+  <div role="tabpanel" id="fundPainel1" aria-labelledby="fundAba1"${fundAba === 1 ? "" : " hidden"}>${origem}<p class="tiny muted" style="margin:8px 0 0">${esc(C.textos.fonteG2)}</p></div>
   <p class="small" style="margin:0"><a href="#fundamentacao-${d.id.toLowerCase()}">${esc(UI.fundPaginaCompleta)}</a></p>`;
-  dlg.onclose = () => { if (origem?.isConnected) origem.focus(); };
-  dlg.showModal();
+}
+function desenharFund() {
+  const d = C.dimensoes[fundIdx], total = C.dimensoes.length;
+  const ant = $("dlgFundAnt"), prox = $("dlgFundProx"), focado = document.activeElement;
+  $("dlgFundPos").textContent = UI.fundPosicao(fundIdx + 1, total);
+  $("dlgFundT").textContent = `${d.id}. ${d.nome}`;
+  ant.disabled = fundIdx === 0;
+  prox.disabled = fundIdx === total - 1;
+  if (focado === ant && ant.disabled) prox.focus();
+  if (focado === prox && prox.disabled) ant.focus();
+  $("dlgFundCorpo").innerHTML = fundJanelaHTML(d, calc(d).nivel);
   $("dlgFundCorpo").scrollTop = 0;
 }
+function irFund(i) {
+  if (i < 0 || i >= C.dimensoes.length || i === fundIdx) return;
+  fundIdx = i;
+  desenharFund();
+}
+function trocarAba(i, focar) {
+  fundAba = i;
+  document.querySelectorAll('#dlgFund [role="tab"]').forEach((t, k) => { t.setAttribute("aria-selected", String(k === i)); t.tabIndex = k === i ? 0 : -1; });
+  document.querySelectorAll('#dlgFund [role="tabpanel"]').forEach((p, k) => { p.hidden = k !== i; });
+  if (focar) $("fundAba" + i).focus();
+}
+function abrirFund(id, origem) {
+  const i = C.dimensoes.findIndex((x) => x.id === id);
+  if (i < 0) return;
+  const dlg = $("dlgFund");
+  if (!dlg.showModal) { location.hash = `#fundamentacao-${id.toLowerCase()}`; return; }
+  fundIdx = i; fundAba = 0;
+  desenharFund();
+  dlg.onclose = () => { if (origem?.isConnected) origem.focus(); };
+  dlg.showModal();
+}
 $("dlgFundFechar").textContent = UI.fecharJanela;
+$("dlgFundAnt").innerHTML = SETA_VOLTAR; $("dlgFundAnt").setAttribute("aria-label", UI.fundAnterior);
+$("dlgFundProx").innerHTML = SETA_AVANCAR; $("dlgFundProx").setAttribute("aria-label", UI.fundProxima);
 $("dlgFundFechar").addEventListener("click", () => $("dlgFund").close());
+$("dlgFundAnt").addEventListener("click", () => irFund(fundIdx - 1));
+$("dlgFundProx").addEventListener("click", () => irFund(fundIdx + 1));
 $("dlgFund").addEventListener("click", (e) => {
-  if (e.target === e.currentTarget || e.target.closest('a[href^="#"]')) $("dlgFund").close();
+  if (e.target === e.currentTarget || e.target.closest('a[href^="#"]')) { $("dlgFund").close(); return; }
+  const aba = e.target.closest("[data-aba]");
+  if (aba) trocarAba(+aba.dataset.aba, true);
 });
+$("dlgFund").addEventListener("keydown", (e) => {
+  if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+  if (e.target.closest("input, textarea, select")) return;
+  const passo = e.key === "ArrowRight" ? 1 : -1;
+  e.preventDefault();
+  if (e.target.closest('[role="tab"]')) trocarAba((fundAba + passo + 2) % 2, true);
+  else irFund(fundIdx + passo);
+});
+// No celular, deslizar o dedo troca de dimensão (fora das tabelas, que rolam de lado).
+$("dlgFundCorpo").addEventListener("touchstart", (e) => {
+  const t = e.touches[0];
+  toque = e.target.closest(".tblwrap") ? null : { x: t.clientX, y: t.clientY };
+}, { passive: true });
+$("dlgFundCorpo").addEventListener("touchend", (e) => {
+  if (!toque) return;
+  const t = e.changedTouches[0], dx = t.clientX - toque.x, dy = t.clientY - toque.y;
+  toque = null;
+  if (Math.abs(dx) > 70 && Math.abs(dx) > 2 * Math.abs(dy)) irFund(fundIdx + (dx < 0 ? 1 : -1));
+}, { passive: true });
 
 function confirmar(titulo, texto, sim, aoSim) {
   const d = $("dlg");
