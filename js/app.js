@@ -441,6 +441,8 @@ function telaAcessibilidade() {
 // ---------- render ----------
 let primeira = true;
 function render() {
+  // Ao trocar de tela (inclusive pelo voltar do navegador), nenhuma janela fica aberta por cima.
+  for (const id of ["dlgFund", "dlg"]) { const j = $(id); if (j?.open) j.close(); }
   const { v, alvo } = rotaAtual();
   desenharMoldura(v);
   let html, titulo;
