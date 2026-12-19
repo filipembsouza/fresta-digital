@@ -9,8 +9,7 @@ export const UI = {
   temaTitulo: "Tema claro e escuro",
   temaParaEscuro: "Mudar para o tema escuro",
   temaParaClaro: "Mudar para o tema claro",
-  temaNota: "O site começa no tema que o seu sistema usa. O botão no cabeçalho alterna entre claro e escuro, e a escolha fica guardada neste navegador.",
-  temaSistemaBtn: "Voltar ao tema do sistema",
+  temaNota: "O site abre sempre no tema claro. O botão no cabeçalho muda para o tema escuro enquanto a página estiver aberta; nada fica guardado no seu navegador.",
   privacidade: "As respostas ficam só nesta aba e somem ao fechar a página. Nenhuma resposta é enviada nem armazenada, aqui ou no seu computador. Antes de sair, baixe o relatório em PDF: é ele que guarda a aplicação.",
   nsOrientacao: (instancia) => `Não sei informar. Quem decide esta condição: ${instancia}. Busque a informação com quem decide e anote o documento no campo abaixo. O item não pontua, e o nível da dimensão fica provisório até a resposta chegar.`,
   faltaTitulo: "O que falta levantar",
@@ -168,7 +167,7 @@ export const UI = {
         "O resultado de cada dimensão é anunciado quando muda.",
         "Nenhuma informação depende só de cor: cada nível tem o nome escrito, e o nível provisório tem contorno tracejado.",
         "A fonte Atkinson Hyperlegible foi criada para leitura por pessoas com baixa visão.",
-        "O site respeita a preferência do sistema por movimento reduzido e por tema escuro, e o cabeçalho traz um botão para alternar entre claro e escuro a qualquer momento.",
+        "O site respeita a preferência do sistema por movimento reduzido. Ele abre sempre no tema claro, e o cabeçalho traz um botão para mudar para o tema escuro a qualquer momento.",
         "O relatório em PDF tem texto selecionável, legível por leitores de tela.",
       ]],
       ["Testes realizados (dezembro de 2026)", [

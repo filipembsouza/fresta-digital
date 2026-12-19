@@ -77,20 +77,12 @@ function autoriaHTML() {
   <p class="small" style="margin:0">${esc(UI.autorRotulo)}: ${esc(UI.autor)} (<a href="${UI.lattes}" rel="noopener" aria-label="${esc(UI.lattesRotulo + " de " + UI.autor)}">${esc(UI.lattesRotulo)}</a>)<br>${esc(UI.orientacaoRotulo)}: ${esc(UI.orientador)} (<a href="${UI.lattesOrientador}" rel="noopener" aria-label="${esc(UI.lattesRotulo + " de " + UI.orientador)}">${esc(UI.lattesRotulo)}</a>)</p>`;
 }
 // ---------- tema ----------
-const TEMA_CHAVE = "fresta-tema";
 const SOL = `<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 1.2v2.2M10 16.6v2.2M1.2 10h2.2M16.6 10h2.2M3.9 3.9l1.6 1.6M14.5 14.5l1.6 1.6M16.1 3.9l-1.6 1.6M5.5 14.5l-1.6 1.6"/></g></svg>`;
 const LUA = `<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M17.2 12.9A7.6 7.6 0 0 1 7.1 2.8a7.6 7.6 0 1 0 10.1 10.1z" fill="currentColor"/></svg>`;
-function temaEscolhido() { try { return localStorage.getItem(TEMA_CHAVE); } catch { return null; } }
-function temaAtual() {
-  const t = document.documentElement.dataset.theme;
-  if (t === "light") return "claro";
-  if (t === "dark") return "escuro";
-  return matchMedia("(prefers-color-scheme: dark)").matches ? "escuro" : "claro";
-}
+function temaAtual() { return document.documentElement.dataset.theme === "dark" ? "escuro" : "claro"; }
 function aplicarTema(t) {
-  const r = document.documentElement;
-  if (t === "sistema") delete r.dataset.theme; else r.dataset.theme = t === "claro" ? "light" : "dark";
-  try { if (t === "sistema") localStorage.removeItem(TEMA_CHAVE); else localStorage.setItem(TEMA_CHAVE, t); } catch { /* sem armazenamento */ }
+  // O site abre sempre no tema claro. A escolha vale enquanto a página estiver aberta e nada é gravado.
+  document.documentElement.dataset.theme = t === "escuro" ? "dark" : "light";
   desenharTema();
 }
 function desenharTema() {
@@ -104,7 +96,6 @@ function desenharTema() {
   document.querySelector('meta[name=theme-color]')?.setAttribute("content", escuro ? "#0A1428" : "#071A3D");
 }
 $("temaBtn").addEventListener("click", () => aplicarTema(temaAtual() === "escuro" ? "claro" : "escuro"));
-matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { if (!temaEscolhido()) desenharTema(); });
 
 function rodape() {
   $("foot").innerHTML = `<div class="wrap">
@@ -426,7 +417,6 @@ function telaAcessibilidade() {
   <h1 tabindex="-1">${esc(UI.acessTitulo)}</h1>
   ${A.secoes.map(([t, itens]) => `<h2>${esc(t)}</h2><ul class="measure" style="display:grid;gap:6px">${itens.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`).join("")}
   <h2>${esc(UI.temaTitulo)}</h2><p class="measure">${esc(UI.temaNota)}</p>
-  <div class="row"><button class="btn sm" type="button" data-act="temaSistema">${esc(UI.temaSistemaBtn)}</button></div>
   <p class="small muted">${esc(A.data)}</p>
 </div></section>`;
 }
@@ -539,8 +529,7 @@ async function acao(a, el) {
   else if (a === "copiar") {
     const { resumoTexto } = await import("./report.js");
     try { await navigator.clipboard.writeText(resumoTexto(C, S)); toast(UI.msg.copiado); } catch { erro(UI.msg.copiaErro); }
-  } else if (a === "temaSistema") { aplicarTema("sistema"); }
-  else if (a === "copiarCitacao") { try { await navigator.clipboard.writeText(UI.citar); toast(UI.msg.copiado); } catch { erro(UI.msg.copiaErro); } }
+  } else if (a === "copiarCitacao") { try { await navigator.clipboard.writeText(UI.citar); toast(UI.msg.copiado); } catch { erro(UI.msg.copiaErro); } }
   else if (a === "limpar") confirmar(UI.limparTitulo, UI.limparTexto, UI.limparSim, () => { S = vazio(); sujo = false; render(); toast(UI.msg.limpo); });
 }
 document.addEventListener("click", (e) => {
