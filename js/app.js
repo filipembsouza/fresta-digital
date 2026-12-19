@@ -561,7 +561,7 @@ function fundJanelaHTML(d, atual) {
     return `<details class="nivfund${eAtual ? " atual" : ""}"${eAtual || (!atual && l.nivel === 1) ? " open" : ""}>
       <summary><strong>Nível ${n.nivel} – ${esc(n.nome)}</strong> <span class="muted small">(${esc(n.faixa)})</span>${eAtual ? ` <span class="tagAtual">${esc(UI.fundAtualMarca)}</span>` : ""}</summary>
       <div class="cols"><div class="stack" style="gap:8px">${l.leitura.map(([k, v]) => `<p style="margin:0"><strong>${esc(k)}:</strong> ${esc(v)}</p>`).join("")}</div>
-      <div><h4>${esc(UI.orientacoes)}</h4><ul>${l.orientacoes.map((o) => `<li>${esc(o)}</li>`).join("")}</ul></div></div></details>`;
+      <div><h3>${esc(UI.orientacoes)}</h3><ul>${l.orientacoes.map((o) => `<li>${esc(o)}</li>`).join("")}</ul></div></div></details>`;
   }).join("");
   const origem = `<div class="tblwrap"><table class="g"><caption class="sr">${esc(UI.fundAbaOrigem)} – ${esc(d.id)}</caption><thead><tr>${UI.fundColunasG2.map((c, i) => `<th scope="col" style="width:${[6, 32, 34, 14, 14][i]}%">${esc(c)}</th>`).join("")}</tr></thead><tbody>${d.itens.map((it) => `<tr><th scope="row">${esc(it.id)}</th><td>${esc(it.texto)}</td><td>${esc(it.g2.encontrou)}</td><td>${esc(it.g2.documentos.join(", "))}</td><td>${esc(it.g2.secoes.join(", "))}</td></tr>`).join("")}</tbody></table></div>`;
   const abas = [UI.fundAbaLeitura, UI.fundAbaOrigem];
