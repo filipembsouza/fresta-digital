@@ -79,6 +79,8 @@ function autoriaHTML() {
 // ---------- tema ----------
 const SOL = `<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 1.2v2.2M10 16.6v2.2M1.2 10h2.2M16.6 10h2.2M3.9 3.9l1.6 1.6M14.5 14.5l1.6 1.6M16.1 3.9l-1.6 1.6M5.5 14.5l-1.6 1.6"/></g></svg>`;
 const LUA = `<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M17.2 12.9A7.6 7.6 0 0 1 7.1 2.8a7.6 7.6 0 1 0 10.1 10.1z" fill="currentColor"/></svg>`;
+// Limpa a preferência de tema gravada por versões anteriores: o site não guarda mais nada no navegador.
+try { localStorage.removeItem("fresta-tema"); } catch { /* sem armazenamento */ }
 function temaAtual() { return document.documentElement.dataset.theme === "dark" ? "escuro" : "claro"; }
 function aplicarTema(t) {
   // O site abre sempre no tema claro. A escolha vale enquanto a página estiver aberta e nada é gravado.
