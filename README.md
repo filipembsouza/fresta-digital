@@ -51,7 +51,8 @@ aponta para o domínio próprio e o `.nojekyll` desliga o processamento Jekyll.
 
 ## Como citar
 
-> NORONHA, Filipe Matheus. Fresta Digital: checklist diagnóstico das condições
+> NORONHA, Filipe Matheus; FERREIRA, Bruno Santos. Fresta Digital: checklist
+> diagnóstico das condições
 > institucionais para o uso pedagógico das tecnologias digitais na educação
 > prisional. Versão 1.0. Brasília: PPGE-MP/UnB, 2026. Disponível em:
 > https://www.frestadigital.com.br.
@@ -60,7 +61,7 @@ aponta para o domínio próprio e o `.nojekyll` desliga o processamento Jekyll.
 
 - Conteúdo (textos do checklist, leituras e orientações): Creative Commons
   Atribuição 4.0 Internacional (CC BY 4.0) — pode ser usado e adaptado, desde
-  que o autor seja citado.
+  que os autores sejam citados.
 - Código: licença MIT, em `LICENSE`.
 - `js/vendor/pdfmake.min.js`: pdfmake, licença MIT, de seus próprios autores.
 - Fonte Atkinson Hyperlegible: Braille Institute of America, sob SIL Open Font
