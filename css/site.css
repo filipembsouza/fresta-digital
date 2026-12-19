@@ -81,11 +81,12 @@ button,input,textarea,select{font:inherit;color:inherit}
 .menubtn{display:none;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:10px;background:var(--bg);color:var(--ink);font-weight:700;cursor:pointer;margin-left:auto}
 @media(max-width:900px){
   .top .wrap{gap:6px 12px;padding-block:8px}
+  .brand{order:1}.temabtn{order:2;margin-left:auto}.menubtn{order:3;margin-left:0}.nav{order:4}
   .menubtn{display:inline-flex}
   .nav{display:none;margin-left:0;width:100%;flex-direction:column;gap:2px;padding:6px 0 4px}
   .nav.aberto{display:flex}
   .nav a{min-height:48px;font-size:16px}
-  .prog{order:3;width:100%;font-size:13px}
+  .prog{order:5;width:100%;font-size:13px}
   .prog .bar{flex:1;height:4px}
 }
 
