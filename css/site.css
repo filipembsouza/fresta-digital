@@ -299,8 +299,6 @@ h1:focus,section:focus,article:focus,main:focus{outline:none}
 .inst .logo{flex:none;display:grid;place-items:center;background:#FFFFFF;border-radius:8px;padding:8px 10px}
 .inst .logo img{display:block;width:84px;height:auto}
 .inst.claro .nomes{color:#DCE7FF}.inst.claro strong{color:#FFFFFF}
-.instband{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:16px 32px;align-items:center;border-top:1px solid var(--bd);padding-top:24px}
-@media(max-width:760px){.instband{grid-template-columns:1fr}}
 
 /* Escala resumida no celular, onde os nomes dos estágios não cabem nos botões */
 .esc-mob{display:none;font-size:13px;color:var(--ink2);margin:-4px 0 0}

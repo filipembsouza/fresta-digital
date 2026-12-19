@@ -154,7 +154,6 @@ function telaInicio() {
     <div class="stack"><h3>${esc(UI.escalaTitulo)}</h3>${escalaLista()}</div>
   </div>
   <div class="row"><button class="btn" type="button" data-act="branco">${esc(UI.emBranco)}</button></div>
-  <div class="instband">${instituicaoHTML(false)}<div class="stack" style="gap:6px">${autoriaHTML()}</div></div>
 </div></section>`;
 }
 
