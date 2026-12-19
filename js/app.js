@@ -292,7 +292,7 @@ function telaResultado() {
   ${m === 0 ? `<div class="pend">${esc(UI.semRespostas)} <a href="#identificacao">${esc(UI.comecar)}</a></div>` : pend.length ? `<div class="pend"><strong>${esc(UI.pendTitulo)}.</strong> ${esc(UI.pendTexto)}<br>${pend.map(({ d }) => `<a href="#${d.id.toLowerCase()}">${esc(d.id)}: ${esc(d.itens.filter((it) => !S.r[it.id]?.v).map((it) => it.id).join(", "))}</a>`).join(" · ")}</div>` : ""}
   ${faltaLevantar()}
   <h2>${esc(UI.leituraTitulo)}</h2>
-  <details class="help"><summary>${esc(lT)}</summary><p>${esc(lI)}</p><p>${esc(C.textos.quadroF2Intro)}</p></details>
+  <details class="help"><summary>${esc(lT)}</summary><p>${esc(lI)}</p><p>${esc(UI.leituraCartoes)}</p></details>
   <div class="cards">${R.map(({ d, c }) => cartao(d, c)).join("")}</div>
   ${m ? `<div class="ex stack" style="gap:10px"><h3>${esc(UI.guardarTitulo)}</h3><p style="margin:0">${esc(UI.guardarTexto)}</p><div class="row"><button class="btn main" type="button" data-act="pdf">${esc(UI.baixarPdf)}</button></div></div>` : ""}
 </div></section>
@@ -321,7 +321,7 @@ function cartao(d, c) {
   const at = itensAtencao(d.itens, resp());
   if (c.completa && at.length) corpo += `<p class="att"><strong>${esc(UI.atencao)}:</strong> ${esc(at.map((a) => `${a.id} (${a.valor})`).join(", "))}.${c.provisorio ? " " + esc(UI.provisorioNota) : ""}</p>`;
   return `<article class="card" id="card-${d.id}" tabindex="-1"><h3>${esc(d.id + ". " + d.nome)} ${nivelChip(c, true)}</h3>${corpo}
-  <p class="tiny" style="margin:12px 0 0"><a href="#fundamentacao-${d.id.toLowerCase()}">${esc(UI.verFundamentacao)}: ${esc(d.id)}</a></p></article>`;
+  <p class="tiny" style="margin:12px 0 0"><a href="#fundamentacao-${d.id.toLowerCase()}" data-act="fund" data-dim="${d.id}" aria-haspopup="dialog">${esc(UI.verFundamentacao)}: ${esc(d.id)}</a></p></article>`;
 }
 
 function preencherLinha(id) {
@@ -374,6 +374,18 @@ function linhaPlano(p, i, ids) {
   <td><button class="btn sm" type="button" data-act="rm" data-i="${i}" aria-label="${esc(UI.removerLinha(n))}">×</button></td></tr>`;
 }
 
+/** Categoria, resultado e quadros G1 e G2 de uma dimensão. `atual` destaca o nível da aplicação. */
+function fundBlocoHTML(d, atual = null) {
+  return `
+    <p><strong>${esc(UI.fundCategoria)}:</strong> ${esc(d.g1.categoria)}<br><strong>${esc(UI.fundResultado)}:</strong> ${esc(d.g1.resultado)}</p>
+    <div class="tblwrap"><table class="g"><caption class="sr">Quadro G1 – ${esc(d.id)}</caption><thead><tr>${UI.fundColunasG1.map((c, i) => `<th scope="col" style="width:${[16, 50, 34][i]}%">${esc(c)}</th>`).join("")}</tr></thead><tbody>
+    ${d.g1.niveis.map((l) => { const n = C.niveis[l.nivel - 1]; return `<tr${l.nivel === atual ? ' class="atual"' : ""}><th scope="row">Nível ${n.nivel}<br><span style="font-weight:400">${esc(n.nome)}<br>(${esc(n.faixa)})</span>${l.nivel === atual ? `<br><span class="tagAtual">${esc(UI.fundAtualMarca)}</span>` : ""}</th><td>${l.leitura.map(([k, v]) => `<p><strong>${esc(k)}:</strong> ${esc(v)}</p>`).join("")}</td><td><ul>${l.orientacoes.map((o) => `<li>${esc(o)}</li>`).join("")}</ul></td></tr>`; }).join("")}
+    </tbody></table></div>
+    <div class="tblwrap"><table class="g"><caption class="sr">Quadro G2 – ${esc(d.id)}</caption><thead><tr>${UI.fundColunasG2.map((c, i) => `<th scope="col" style="width:${[6, 32, 34, 14, 14][i]}%">${esc(c)}</th>`).join("")}</tr></thead><tbody>
+    ${d.itens.map((it) => `<tr><th scope="row">${esc(it.id)}</th><td>${esc(it.texto)}</td><td>${esc(it.g2.encontrou)}</td><td>${esc(it.g2.documentos.join(", "))}</td><td>${esc(it.g2.secoes.join(", "))}</td></tr>`).join("")}
+    </tbody></table></div>`;
+}
+
 function telaFundamentacao() {
   return `<section class="band"><div class="wrap stack" style="gap:20px">
   <h1 tabindex="-1">${esc(UI.fundTitulo)}</h1>
@@ -381,13 +393,7 @@ function telaFundamentacao() {
   <nav class="toc" aria-label="Dimensões">${C.dimensoes.map((d) => `<a href="#fundamentacao-${d.id.toLowerCase()}">${esc(d.id)}</a>`).join("")}</nav>
   ${C.dimensoes.map((d) => `<section class="stack" id="fund-${d.id.toLowerCase()}" tabindex="-1" style="gap:12px;padding-top:12px">
     <h2>${esc(d.id + ". " + d.nome)}</h2>
-    <p><strong>${esc(UI.fundCategoria)}:</strong> ${esc(d.g1.categoria)}<br><strong>${esc(UI.fundResultado)}:</strong> ${esc(d.g1.resultado)}</p>
-    <div class="tblwrap"><table class="g"><caption class="sr">Quadro G1 – ${esc(d.id)}</caption><thead><tr>${UI.fundColunasG1.map((c, i) => `<th scope="col" style="width:${[16, 50, 34][i]}%">${esc(c)}</th>`).join("")}</tr></thead><tbody>
-    ${d.g1.niveis.map((l) => { const n = C.niveis[l.nivel - 1]; return `<tr><th scope="row">Nível ${n.nivel}<br><span style="font-weight:400">${esc(n.nome)}<br>(${esc(n.faixa)})</span></th><td>${l.leitura.map(([k, v]) => `<p><strong>${esc(k)}:</strong> ${esc(v)}</p>`).join("")}</td><td><ul>${l.orientacoes.map((o) => `<li>${esc(o)}</li>`).join("")}</ul></td></tr>`; }).join("")}
-    </tbody></table></div>
-    <div class="tblwrap"><table class="g"><caption class="sr">Quadro G2 – ${esc(d.id)}</caption><thead><tr>${UI.fundColunasG2.map((c, i) => `<th scope="col" style="width:${[6, 32, 34, 14, 14][i]}%">${esc(c)}</th>`).join("")}</tr></thead><tbody>
-    ${d.itens.map((it) => `<tr><th scope="row">${esc(it.id)}</th><td>${esc(it.texto)}</td><td>${esc(it.g2.encontrou)}</td><td>${esc(it.g2.documentos.join(", "))}</td><td>${esc(it.g2.secoes.join(", "))}</td></tr>`).join("")}
-    </tbody></table></div>
+    ${fundBlocoHTML(d)}
   </section>`).join("")}
   <p class="tiny muted">${esc(C.textos.fonteG1)}<br>${esc(C.textos.quadroG2Intro)}<br>${esc(C.textos.fonteG2)}</p>
 </div></section>`;
@@ -499,6 +505,7 @@ document.addEventListener("input", (e) => {
 });
 
 async function acao(a, el) {
+  if (a === "fund") { abrirFund(el.dataset.dim, el); return; }
   if (a === "ir") { const c = $(el.dataset.alvo); c?.scrollIntoView({ block: "start" }); c?.focus({ preventScroll: true }); }
   else if (a === "levar") {
     const sug = sugerirPrioridades(C.dimensoes, resp());
@@ -539,6 +546,27 @@ document.addEventListener("click", (e) => {
   if (b) { e.preventDefault(); acao(b.dataset.act, b); }
 });
 
+
+function abrirFund(id, origem) {
+  const d = C.dimensoes.find((x) => x.id === id);
+  if (!d) return;
+  const dlg = $("dlgFund");
+  if (!dlg.showModal) { location.hash = `#fundamentacao-${d.id.toLowerCase()}`; return; }
+  const c = calc(d);
+  $("dlgFundT").textContent = `${UI.fundTitulo}: ${d.id}. ${d.nome}`;
+  $("dlgFundCorpo").innerHTML = `${c.nivel ? `<p class="small muted" style="margin:0">${esc(UI.fundNivelAtual(c.nivel))}</p>` : ""}
+  ${fundBlocoHTML(d, c.nivel)}
+  <p class="tiny muted" style="margin:0">${esc(C.textos.fonteG1)}<br>${esc(C.textos.fonteG2)}</p>
+  <p class="small" style="margin:0"><a href="#fundamentacao-${d.id.toLowerCase()}">${esc(UI.fundPaginaCompleta)}</a></p>`;
+  dlg.onclose = () => { if (origem?.isConnected) origem.focus(); };
+  dlg.showModal();
+  $("dlgFundCorpo").scrollTop = 0;
+}
+$("dlgFundFechar").textContent = UI.fechar;
+$("dlgFundFechar").addEventListener("click", () => $("dlgFund").close());
+$("dlgFund").addEventListener("click", (e) => {
+  if (e.target === e.currentTarget || e.target.closest('a[href^="#"]')) $("dlgFund").close();
+});
 
 function confirmar(titulo, texto, sim, aoSim) {
   const d = $("dlg");
