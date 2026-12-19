@@ -69,6 +69,8 @@ export const UI = {
   fundAnterior: "Dimensão anterior",
   fundProxima: "Próxima dimensão",
   voltarResultado: "Voltar ao resultado",
+  continuarPreenchimento: "Continuar o preenchimento",
+  revisarRespostas: "Revisar as respostas",
   planoIntro: "Para cada prioridade escolhida, preencha uma linha do quadro abaixo. Em “O que fazer”, use as orientações do cartão da dimensão, no resultado, para o nível da unidade; para itens marcados com NS, a ação é buscar a informação. Em “Com quem articular”, use o nível de decisão indicado no item. O prazo é definido pela equipe, considerando o calendário letivo e a data da próxima aplicação do checklist. Em “Registro que vai mostrar a mudança”, indique o documento que comprovará o avanço: é ele que será conferido na próxima aplicação. Antes do quadro, há um exemplo de linha preenchida.",
   fundPaginaCompleta: "Abrir a página completa da Fundamentação",
   fecharJanela: "Fechar",

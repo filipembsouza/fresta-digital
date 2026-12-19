@@ -274,7 +274,9 @@ function telaResultado() {
   const esc3 = escolhidas(sug);
   const [lT, lI] = partir(C.textos.comoLer);
   const [pT, pI] = partir(C.textos.porOndeComecar);
+  const volta = m < 28 ? [primeiraPendente(), UI.continuarPreenchimento] : ["#d1", UI.revisarRespostas];
   return `<section class="dark band"><div class="wrap stack" style="gap:18px">
+  <div><a class="btn sm ghost" href="${volta[0]}">${SETA_VOLTAR}${esc(volta[1])}</a></div>
   <div class="row" style="justify-content:space-between;align-items:baseline"><h1 tabindex="-1" style="color:#FFFFFF">${esc(UI.resultadoTitulo)}</h1><span class="muted small">${esc(UI.contagem(m, nsTotal()))}</span></div>
   <p class="measure muted">${esc(UI.resultadoIntro)}</p>
   <div class="profile">
