@@ -11,6 +11,8 @@ export const UI = {
   continuar: "Continuar diagnóstico",
   abrirSalva: "Abrir aplicação salva",
   emBranco: "Baixar checklist em branco (PDF)",
+  nomeTitulo: "Por que Fresta Digital",
+  nome: "Fresta é a abertura estreita por onde a luz atravessa uma parede fechada. É a imagem que esta pesquisa encontrou para o uso pedagógico das tecnologias digitais na prisão: ele não entra por uma porta aberta, mas por aberturas estreitas, condicionadas pela segurança, pela norma e pela infraestrutura — e que existem mesmo onde parecem não existir. O checklist serve para enxergar essas frestas: onde já há passagem, onde ainda está fechado e de quem depende alargar cada abertura.",
   passosTitulo: "Do diagnóstico ao plano, em quatro passos",
   passos: [
     ["Passo 1", "Identifique a unidade", "Unidade, escola, data e quem responde."],

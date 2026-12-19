@@ -116,6 +116,7 @@ function telaInicio() {
     <div class="priv">${CADEADO}<span>${esc(UI.privacidade)}</span></div>
   </div>${ARTE}</div></section>
 <section class="band"><div class="wrap stack" style="gap:28px">
+  <div class="stack" style="gap:10px"><h2>${esc(UI.nomeTitulo)}</h2><p class="measure">${esc(UI.nome)}</p></div>
   <h2>${esc(UI.passosTitulo)}</h2>
   <ol class="steps">${UI.passos.map(([k, t, d]) => `<li><span class="k">${esc(k)}</span><strong>${esc(t)}</strong><span class="small">${esc(d)}</span></li>`).join("")}</ol>
   <div class="two">
