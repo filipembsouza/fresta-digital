@@ -1,7 +1,7 @@
 // Fresta Digital – aplicação. Estado só em memória; nada é armazenado nem enviado.
 import { UI } from "./ui-text.js";
 import { calcularDimensao, faixasTexto, itensAtencao, sugerirPrioridades, VALORES, FAIXAS } from "./calc.js";
-import { baixar, lerAplicacao, serializar } from "./file.js";
+import { baixar } from "./file.js";
 
 {
 const $ = (id) => document.getElementById(id);
@@ -141,7 +141,6 @@ function telaInicio() {
     <p class="measure">${esc(serve)}</p>
     <div class="row">
       <a class="btn main" href="${marcados() ? primeiraPendente() : "#identificacao"}">${esc(marcados() ? UI.continuar : UI.comecar)}</a>
-      <button class="btn ghost" type="button" data-act="abrir">${esc(UI.abrirSalva)}</button>
     </div>
     <div class="priv">${CADEADO}<span>${esc(UI.privacidade)}</span></div>
   </div>${ARTE}</div></section>
@@ -198,7 +197,8 @@ function selDimCompleta(d) {
   return c.nivel ? UI.dimCompleta(c.nivel, c.provisorio) : UI.dimCompletaSemNivel;
 }
 
-function dica(v) {
+function dica(v, it) {
+  if (v === "NS" && it) return UI.nsOrientacao(it.nivelDecisao);
   const e = C.escala.find((x) => x.valor === v);
   return e ? e.linha.replace(/[;.]$/, ".") : "";
 }
@@ -219,7 +219,7 @@ function telaDimensao(i) {
       <div class="meta"><span>${esc(UI.nivelDecisao)}: <strong>${esc(it.nivelDecisao)}</strong></span></div>
       <div class="scale">${C.escala.map((e) => `<label class="${e.valor === "NS" ? "ns" : ""}"><input type="radio" name="${k}" id="${k}-${e.valor}" value="${e.valor}" data-item="${it.id}"${v === e.valor ? " checked" : ""} aria-describedby="${k}-dica"><span><b>${esc(e.valor)}</b><small aria-hidden="true">${esc(e.valor === "NS" ? "não sei" : e.rotulo)}</small><span class="sr">, ${esc(e.rotulo)}</span></span></label>`).join("")}</div>
       <p class="esc-mob" aria-hidden="true">${esc(UI.escalaCurta)}</p>
-      <p class="stagehint" id="${k}-dica">${esc(dica(v))}</p>
+      <p class="stagehint" id="${k}-dica">${esc(dica(v, it))}</p>
       <div class="docf"><label for="${k}-doc">${esc(UI.ondeRegistrado)}</label><input type="text" id="${k}-doc" data-doc="${it.id}" autocomplete="off" value="${esc(S.r[it.id]?.doc || "")}"></div>
       <details class="orig"><summary>${esc(UI.origemBotao)}</summary><dl>
         <dt>${esc(UI.origemEncontrou)}</dt><dd>${esc(it.g2.encontrou)}</dd>
@@ -267,8 +267,11 @@ function escolhidas(sug) {
   return sug.slice(0, 3).map((s) => s.id);
 }
 
-function lembrete() {
-  return marcados() === 28 && sujo ? `<div class="lembrete" id="lembrete"><span>${esc(UI.lembreteSalvar)}</span><button class="btn sm main" type="button" data-act="salvar">${esc(UI.salvar)}</button></div>` : "";
+function faltaLevantar() {
+  const faltas = C.dimensoes.flatMap((d) => d.itens.filter((it) => S.r[it.id]?.v === "NS").map((it) => ({ d, it })));
+  if (!faltas.length) return "";
+  return `<div class="ex stack" style="gap:10px"><h3>${esc(UI.faltaTitulo)}</h3><p style="margin:0">${esc(UI.faltaIntro)}</p>
+  <ul style="list-style:none;padding:0;margin:0;display:grid;gap:10px">${faltas.map(({ d, it }) => `<li><strong>${esc(it.id)}</strong> ${esc(it.texto)}<br><span class="small muted">${esc(UI.nivelDecisao)}: ${esc(it.nivelDecisao)}</span></li>`).join("")}</ul></div>`;
 }
 function telaResultado() {
   const R = C.dimensoes.map((d) => ({ d, c: calc(d) }));
@@ -293,12 +296,12 @@ function telaResultado() {
   </div>
 </div></section>
 <section class="band"><div class="wrap stack" style="gap:18px">
-  ${lembrete()}
   ${m === 0 ? `<div class="pend">${esc(UI.semRespostas)} <a href="#identificacao">${esc(UI.comecar)}</a></div>` : pend.length ? `<div class="pend"><strong>${esc(UI.pendTitulo)}.</strong> ${esc(UI.pendTexto)}<br>${pend.map(({ d }) => `<a href="#${d.id.toLowerCase()}">${esc(d.id)}: ${esc(d.itens.filter((it) => !S.r[it.id]?.v).map((it) => it.id).join(", "))}</a>`).join(" · ")}</div>` : ""}
+  ${faltaLevantar()}
   <h2>${esc(UI.leituraTitulo)}</h2>
   <details class="help"><summary>${esc(lT)}</summary><p>${esc(lI)}</p><p>${esc(C.textos.quadroF2Intro)}</p></details>
   <div class="cards">${R.map(({ d, c }) => cartao(d, c)).join("")}</div>
-  ${m ? `<div class="ex stack" style="gap:10px"><h3>${esc(UI.guardarTitulo)}</h3><p style="margin:0">${esc(UI.guardarTexto)}</p><div class="row"><button class="btn main" type="button" data-act="pdf">${esc(UI.baixarPdf)}</button><button class="btn" type="button" data-act="salvar">${esc(UI.salvar)}</button></div></div>` : ""}
+  ${m ? `<div class="ex stack" style="gap:10px"><h3>${esc(UI.guardarTitulo)}</h3><p style="margin:0">${esc(UI.guardarTexto)}</p><div class="row"><button class="btn main" type="button" data-act="pdf">${esc(UI.baixarPdf)}</button></div></div>` : ""}
 </div></section>
 <section class="dark band"><div class="wrap stack" style="gap:16px">
   <h2 style="color:#FFFFFF">${esc(UI.prioTitulo)}</h2>
@@ -342,7 +345,6 @@ function telaPlano() {
   const ids = C.dimensoes.flatMap((d) => d.itens.map((it) => it.id));
   return `<section class="band"><div class="wrap stack" style="gap:18px">
   <h1 tabindex="-1">${esc(UI.planoTitulo)}</h1>
-  ${lembrete()}
   <p class="measure">${esc(cI)}</p>
   <div class="ex"><strong>${esc(UI.exemploTitulo)}</strong><dl>${ex.colunas.map((col, i) => `<dt>${esc(col)}</dt><dd>${esc(ex.linha[i])}</dd>`).join("")}</dl><p class="tiny muted" style="margin:8px 0 0">${esc(C.textos.fonteF3)}</p></div>
   <div class="tbl"><table class="plan"><caption class="sr">${esc(UI.planoTitulo)}</caption><thead><tr>${UI.colunas.map((c, i) => `<th scope="col" style="width:${[8, 28, 14, 16, 12, 18][i]}%">${esc(c)}</th>`).join("")}<th scope="col" style="width:4%"><span class="sr">Ações</span></th></tr></thead>
@@ -364,7 +366,6 @@ function telaPlano() {
       <button class="btn main" type="button" data-act="pdf"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0-4-4m4 4 4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>${esc(UI.baixarPdf)}</button>
       <button class="btn" type="button" data-act="print"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8V3h10v5M5 14H3V8h14v6h-2M6 12h8v5H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>${esc(UI.imprimir)}</button>
       <button class="btn" type="button" data-act="copiar">${esc(UI.copiar)}</button>
-      <button class="btn" type="button" data-act="salvar">${esc(UI.salvar)}</button>
     </div>
     <p class="small muted">${esc(UI.nadaSai)}</p>
     <p class="small muted">${esc(C.textos.nota)}</p>
@@ -471,7 +472,7 @@ function aoMarcar(id, v) {
   S.r[id] = { v, doc: S.r[id]?.doc || "" };
   marcarSujo();
   const x = itemPorId(id);
-  $(chave(id) + "-dica").textContent = dica(v);
+  $(chave(id) + "-dica").textContent = dica(v, x.it);
   $("dimres").innerHTML = rodapeDimensao(x.d);
   $("dimpend").innerHTML = pendenteOutra(x.d);
   for (const d of C.dimensoes) { const st = statusDim(calc(d)); document.querySelectorAll(`[data-st="${d.id}"]`).forEach((el) => { el.textContent = st.t; el.classList.toggle("done", st.ok); }); }
@@ -506,7 +507,6 @@ document.addEventListener("input", (e) => {
 });
 
 async function acao(a, el) {
-  if (a === "abrir") { $("arquivo").value = ""; $("arquivo").click(); }
   else if (a === "ir") { const c = $(el.dataset.alvo); c?.scrollIntoView({ block: "start" }); c?.focus({ preventScroll: true }); }
   else if (a === "levar") {
     const sug = sugerirPrioridades(C.dimensoes, resp());
@@ -541,27 +541,13 @@ async function acao(a, el) {
     try { await navigator.clipboard.writeText(resumoTexto(C, S)); toast(UI.msg.copiado); } catch { erro(UI.msg.copiaErro); }
   } else if (a === "temaSistema") { aplicarTema("sistema"); }
   else if (a === "copiarCitacao") { try { await navigator.clipboard.writeText(UI.citar); toast(UI.msg.copiado); } catch { erro(UI.msg.copiaErro); } }
-  else if (a === "salvar") {
-    const r = await baixar(`fresta-digital-aplicacao-${S.ident.data || hoje()}.json`, serializar(S));
-    if (r === "salvo") { sujo = false; $("lembrete")?.remove(); }
-    r === "salvo" ? toast(UI.msg.salvo) : r === "recusado" ? toast(UI.msg.recusado) : erro(UI.msg.semDownload);
-  } else if (a === "limpar") confirmar(UI.limparTitulo, UI.limparTexto, UI.limparSim, () => { S = vazio(); sujo = false; render(); toast(UI.msg.limpo); });
+  else if (a === "limpar") confirmar(UI.limparTitulo, UI.limparTexto, UI.limparSim, () => { S = vazio(); sujo = false; render(); toast(UI.msg.limpo); });
 }
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-act]");
   if (b) { e.preventDefault(); acao(b.dataset.act, b); }
 });
 
-$("arquivo").addEventListener("change", async (e) => {
-  const f = e.target.files?.[0]; if (!f) return;
-  try {
-    if (f.size > 2_000_000) throw new Error("grande");
-    const { estado, versao } = lerAplicacao(await f.text(), vazio);
-    S = estado; sujo = false;
-    location.hash = "#resultado"; render();
-    toast(versao === "1.0" ? UI.msg.aberto : UI.msg.abertoAviso(versao));
-  } catch { erro(UI.msg.arquivoInvalido); }
-});
 
 function confirmar(titulo, texto, sim, aoSim) {
   const d = $("dlg");

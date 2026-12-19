@@ -323,7 +323,6 @@ h1:focus,section:focus,article:focus,main:focus{outline:none}
 }
 
 /* Lembrete de salvar */
-.lembrete{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;background:var(--surf);border:2px solid var(--acc);border-radius:12px;padding:12px 16px;font-weight:700}
 /* Dimensão completa */
 .dimok{font-size:14px;font-weight:700;color:var(--ok);background:var(--surf2);border-radius:999px;padding:3px 10px}
 /* Menu de dimensões: fixo ao rolar no computador; seletor compacto no celular */
